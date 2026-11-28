@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-28T20:06:39.235578048Z",
+  "generated": "2026-11-28T20:16:39.234980003Z",
   "tiers": [
     {
       "key": "HT1",
@@ -4273,6 +4273,36 @@
       "licensed": false
     },
     {
+      "uuid": "55a0698c-f5c2-3d42-84d2-dbb9ff92e531",
+      "name": "Mivina1876",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 0,
+      "deaths": 4,
+      "bestStreak": 0,
+      "kits": {
+        "akm_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 0,
+          "deaths": 4
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "1c18fd5a-dbcc-3908-b4eb-ab680e28334a",
       "name": "_Keo_",
       "points": 0,
@@ -7214,6 +7244,36 @@
           "losses": 1,
           "kills": 0,
           "deaths": 1
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "5b75569a-c817-3e23-b1d2-5bf17a7c21f8",
+      "name": "ForeverYoungia",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 1,
+      "kills": 4,
+      "deaths": 3,
+      "bestStreak": 0,
+      "kits": {
+        "akm_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 3,
+          "deaths": 3
         }
       },
       "licensed": false
@@ -19722,18 +19782,18 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 13,
-      "losses": 12,
-      "kills": 76,
-      "deaths": 67,
+      "wins": 14,
+      "losses": 13,
+      "kills": 82,
+      "deaths": 70,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
-          "games": 4,
-          "wins": 2,
+          "games": 5,
+          "wins": 3,
           "losses": 2,
-          "kills": 6,
-          "deaths": 7
+          "kills": 12,
+          "deaths": 9
         },
         "aug_atl": {
           "games": 1,
