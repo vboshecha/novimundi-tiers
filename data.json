@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-28T21:06:39.240378181Z",
+  "generated": "2026-11-28T21:11:39.235391316Z",
   "tiers": [
     {
       "key": "HT1",
@@ -3851,9 +3851,9 @@
         "tournament": 1000
       },
       "wins": 5,
-      "losses": 11,
-      "kills": 40,
-      "deaths": 56,
+      "losses": 13,
+      "kills": 45,
+      "deaths": 59,
       "bestStreak": 0,
       "kits": {
         "dmr_atl": {
@@ -3871,11 +3871,11 @@
           "deaths": 6
         },
         "m1novi": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
-          "losses": 4,
-          "kills": 20,
-          "deaths": 25
+          "losses": 5,
+          "kills": 25,
+          "deaths": 27
         },
         "tournament": {
           "games": 2,
@@ -4654,10 +4654,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 31,
+      "wins": 33,
       "losses": 37,
-      "kills": 339,
-      "deaths": 287,
+      "kills": 344,
+      "deaths": 289,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -4675,11 +4675,11 @@
           "deaths": 19
         },
         "m1novi": {
-          "games": 22,
-          "wins": 9,
+          "games": 23,
+          "wins": 10,
           "losses": 13,
-          "kills": 142,
-          "deaths": 121
+          "kills": 145,
+          "deaths": 123
         },
         "tournament": {
           "games": 6,
@@ -17056,6 +17056,36 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "38f78fde-a8ec-315c-b9d5-edd495f619d6",
+      "name": "VladUnanYT",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 2,
+      "kills": 0,
+      "deaths": 6,
+      "bestStreak": 0,
+      "kits": {
+        "m1novi": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 0,
+          "deaths": 5
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "511da606-7dd5-3cf5-80bb-9fe76a6e45b2",
