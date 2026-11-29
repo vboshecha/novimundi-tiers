@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-29T01:36:39.238777043Z",
+  "generated": "2026-11-29T01:41:39.234233695Z",
   "tiers": [
     {
       "key": "HT1",
@@ -7710,7 +7710,7 @@
         "tournament": 1000
       },
       "wins": 2,
-      "losses": 1,
+      "losses": 2,
       "kills": 51,
       "deaths": 19,
       "bestStreak": 0,
@@ -9973,10 +9973,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 1,
+      "wins": 2,
       "losses": 2,
       "kills": 10,
-      "deaths": 35,
+      "deaths": 36,
       "bestStreak": 0,
       "kits": {
         "vintovka": {
@@ -11121,8 +11121,8 @@
         "tournament": 1000
       },
       "wins": 1,
-      "losses": 2,
-      "kills": 21,
+      "losses": 3,
+      "kills": 22,
       "deaths": 28,
       "bestStreak": 0,
       "kits": {
