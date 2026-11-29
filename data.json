@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-29T00:31:39.233330141Z",
+  "generated": "2026-11-29T01:11:39.235740915Z",
   "tiers": [
     {
       "key": "HT1",
@@ -7696,6 +7696,36 @@
       "licensed": false
     },
     {
+      "uuid": "15520b46-482b-39ad-bbdf-fa96c3b087cc",
+      "name": "Amerouse",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 6,
+      "deaths": 6,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 6,
+          "deaths": 6
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "5f1cf247-43ca-3d51-83cc-0e05b9a48d06",
       "name": "koffe_",
       "points": 0,
@@ -9923,6 +9953,36 @@
       "licensed": true
     },
     {
+      "uuid": "376ce64e-8e6b-3a15-a81d-c9d1d495f387",
+      "name": "timeak",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 3,
+      "deaths": 4,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 3,
+          "deaths": 4
+        }
+      },
+      "licensed": true
+    },
+    {
       "uuid": "73c07fdf-0fc6-39c9-ab78-c1fdf5d24ec3",
       "name": "avvalyyn",
       "points": 0,
@@ -11027,6 +11087,36 @@
           "wins": 1,
           "losses": 0,
           "kills": 6,
+          "deaths": 2
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "1a9132b0-326a-37ee-a5ef-1acc89a680dd",
+      "name": "RegaksS",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 3,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 3,
           "deaths": 2
         }
       },
