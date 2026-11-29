@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-29T10:41:39.254170017Z",
+  "generated": "2026-11-29T10:46:39.291338776Z",
   "tiers": [
     {
       "key": "HT1",
@@ -2050,7 +2050,7 @@
       "wins": 9,
       "losses": 18,
       "kills": 67,
-      "deaths": 66,
+      "deaths": 67,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -2867,7 +2867,7 @@
       "wins": 20,
       "losses": 36,
       "kills": 90,
-      "deaths": 149,
+      "deaths": 150,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -3312,7 +3312,7 @@
       "wins": 29,
       "losses": 14,
       "kills": 109,
-      "deaths": 139,
+      "deaths": 140,
       "bestStreak": 0,
       "kits": {
         "dmr_atl": {
@@ -4860,7 +4860,7 @@
       "wins": 13,
       "losses": 33,
       "kills": 77,
-      "deaths": 82,
+      "deaths": 84,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -7028,8 +7028,8 @@
       },
       "wins": 3,
       "losses": 11,
-      "kills": 29,
-      "deaths": 68,
+      "kills": 30,
+      "deaths": 71,
       "bestStreak": 0,
       "kits": {},
       "licensed": false
@@ -8907,8 +8907,8 @@
       },
       "wins": 27,
       "losses": 21,
-      "kills": 185,
-      "deaths": 90,
+      "kills": 192,
+      "deaths": 91,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -9778,7 +9778,7 @@
       "wins": 3,
       "losses": 22,
       "kills": 29,
-      "deaths": 54,
+      "deaths": 55,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -12028,7 +12028,7 @@
       "wins": 1,
       "losses": 0,
       "kills": 4,
-      "deaths": 3,
+      "deaths": 4,
       "bestStreak": 0,
       "kits": {},
       "licensed": true
@@ -16090,8 +16090,8 @@
       },
       "wins": 8,
       "losses": 8,
-      "kills": 67,
-      "deaths": 56,
+      "kills": 69,
+      "deaths": 57,
       "bestStreak": 0,
       "kits": {
         "m1novi": {
@@ -18427,7 +18427,7 @@
       "wins": 30,
       "losses": 39,
       "kills": 145,
-      "deaths": 127,
+      "deaths": 128,
       "bestStreak": 3,
       "kits": {
         "akm_atl": {
@@ -18728,7 +18728,7 @@
       },
       "wins": 12,
       "losses": 22,
-      "kills": 54,
+      "kills": 59,
       "deaths": 67,
       "bestStreak": 0,
       "kits": {
@@ -19166,8 +19166,8 @@
       },
       "wins": 23,
       "losses": 39,
-      "kills": 176,
-      "deaths": 184,
+      "kills": 178,
+      "deaths": 187,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
