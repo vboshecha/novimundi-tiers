@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-30T18:16:39.234680251Z",
+  "generated": "2026-11-30T18:41:39.239234288Z",
   "tiers": [
     {
       "key": "HT1",
@@ -14261,6 +14261,43 @@
       "licensed": true
     },
     {
+      "uuid": "16eb7a7d-184c-3443-8107-1f8759d192ea",
+      "name": "1_LARPAGEN_1",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 2,
+      "losses": 0,
+      "kills": 4,
+      "deaths": 2,
+      "bestStreak": 2,
+      "kits": {
+        "akm_atl": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 2,
+          "deaths": 1
+        },
+        "dmr_atl": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 2,
+          "deaths": 1
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "dfa8a419-f7ae-386c-a4dc-a854ad1bf0ca",
       "name": "TryMore1337",
       "points": 0,
@@ -16463,6 +16500,43 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "657fbb05-d587-3202-b83c-59825e95ab3b",
+      "name": "1_larpanson_1",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 2,
+      "kills": 2,
+      "deaths": 4,
+      "bestStreak": 0,
+      "kits": {
+        "akm_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 2
+        },
+        "dmr_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 2
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "36e1b295-bcec-303d-9483-3134df85576e",
