@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-30T16:36:39.259132273Z",
+  "generated": "2026-11-30T16:41:39.257256729Z",
   "tiers": [
     {
       "key": "HT1",
@@ -2048,7 +2048,7 @@
         "tournament": 1000
       },
       "wins": 13,
-      "losses": 25,
+      "losses": 26,
       "kills": 97,
       "deaths": 87,
       "bestStreak": 0,
@@ -2342,9 +2342,9 @@
         "tournament": 1000
       },
       "wins": 22,
-      "losses": 89,
-      "kills": 91,
-      "deaths": 147,
+      "losses": 90,
+      "kills": 93,
+      "deaths": 151,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -2379,8 +2379,8 @@
           "games": 13,
           "wins": 2,
           "losses": 11,
-          "kills": 18,
-          "deaths": 32
+          "kills": 20,
+          "deaths": 35
         },
         "tournament": {
           "games": 1,
@@ -4976,7 +4976,7 @@
         "tournament": 1000
       },
       "wins": 4,
-      "losses": 5,
+      "losses": 6,
       "kills": 17,
       "deaths": 14,
       "bestStreak": 0,
@@ -9983,7 +9983,7 @@
         "tournament": 1000
       },
       "wins": 3,
-      "losses": 35,
+      "losses": 36,
       "kills": 33,
       "deaths": 87,
       "bestStreak": 0,
@@ -14357,11 +14357,19 @@
         "tournament": 1000
       },
       "wins": 4,
-      "losses": 14,
-      "kills": 14,
-      "deaths": 22,
+      "losses": 15,
+      "kills": 17,
+      "deaths": 24,
       "bestStreak": 0,
-      "kits": {},
+      "kits": {
+        "m1novi": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 3,
+          "deaths": 2
+        }
+      },
       "licensed": true
     },
     {
@@ -19172,9 +19180,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 37,
+      "wins": 38,
       "losses": 46,
-      "kills": 189,
+      "kills": 190,
       "deaths": 152,
       "bestStreak": 3,
       "kits": {
@@ -19475,7 +19483,7 @@
         "tournament": 1000
       },
       "wins": 16,
-      "losses": 29,
+      "losses": 30,
       "kills": 93,
       "deaths": 85,
       "bestStreak": 0,
