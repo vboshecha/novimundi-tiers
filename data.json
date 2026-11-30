@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-11-30T18:46:39.238958029Z",
+  "generated": "2026-11-30T18:51:39.238416831Z",
   "tiers": [
     {
       "key": "HT1",
@@ -1808,8 +1808,8 @@
       },
       "wins": 5,
       "losses": 4,
-      "kills": 38,
-      "deaths": 42,
+      "kills": 43,
+      "deaths": 44,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
@@ -1823,8 +1823,8 @@
           "games": 1,
           "wins": 0,
           "losses": 1,
-          "kills": 7,
-          "deaths": 11
+          "kills": 12,
+          "deaths": 13
         },
         "dmr_atl": {
           "games": 6,
@@ -14274,10 +14274,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 4,
-      "losses": 0,
-      "kills": 9,
-      "deaths": 4,
+      "wins": 5,
+      "losses": 1,
+      "kills": 12,
+      "deaths": 5,
       "bestStreak": 3,
       "kits": {
         "akm_atl": {
@@ -14288,11 +14288,11 @@
           "deaths": 1
         },
         "aug_atl": {
-          "games": 0,
+          "games": 1,
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "kills": 1,
-          "deaths": 1
+          "deaths": 2
         },
         "dmr_atl": {
           "games": 1,
@@ -16529,10 +16529,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 0,
-      "losses": 4,
-      "kills": 4,
-      "deaths": 9,
+      "wins": 1,
+      "losses": 5,
+      "kills": 5,
+      "deaths": 12,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -16543,10 +16543,10 @@
           "deaths": 2
         },
         "aug_atl": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 1,
+          "kills": 2,
           "deaths": 1
         },
         "dmr_atl": {
@@ -20969,8 +20969,8 @@
       },
       "wins": 14,
       "losses": 13,
-      "kills": 82,
-      "deaths": 70,
+      "kills": 84,
+      "deaths": 75,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -20984,8 +20984,8 @@
           "games": 1,
           "wins": 1,
           "losses": 0,
-          "kills": 7,
-          "deaths": 3
+          "kills": 9,
+          "deaths": 8
         },
         "dmr_atl": {
           "games": 1,
