@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-01T15:51:39.241879591Z",
+  "generated": "2026-12-01T15:56:39.243430794Z",
   "tiers": [
     {
       "key": "HT1",
@@ -3451,6 +3451,28 @@
       "licensed": false
     },
     {
+      "uuid": "2c80e3a0-f383-38db-b8e8-b7fe2ca9bf19",
+      "name": "sqless",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 0,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": true
+    },
+    {
       "uuid": "c86e95bc-1ca0-30ec-b497-2ff0db9e2187",
       "name": "ClownPierce",
       "points": 0,
@@ -4292,10 +4314,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 5,
-      "losses": 4,
-      "kills": 52,
-      "deaths": 38,
+      "wins": 7,
+      "losses": 5,
+      "kills": 60,
+      "deaths": 41,
       "bestStreak": 1,
       "kits": {
         "aug_atl": {
@@ -6540,10 +6562,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 38,
-      "losses": 24,
-      "kills": 131,
-      "deaths": 76,
+      "wins": 39,
+      "losses": 25,
+      "kills": 132,
+      "deaths": 81,
       "bestStreak": 0,
       "kits": {
         "dmr_atl": {
@@ -14018,6 +14040,28 @@
       "licensed": false
     },
     {
+      "uuid": "803be16f-0690-3cca-a031-77a6abe88b88",
+      "name": "Krytoi_pacan",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 4,
+      "deaths": 1,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": true
+    },
+    {
       "uuid": "2352f7a5-9902-38d3-b367-7bef11bb8916",
       "name": "axmatsila221091",
       "points": 0,
@@ -14883,9 +14927,9 @@
         "tournament": 1000
       },
       "wins": 11,
-      "losses": 12,
+      "losses": 14,
       "kills": 83,
-      "deaths": 77,
+      "deaths": 79,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
