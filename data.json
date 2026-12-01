@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-01T10:31:39.241235862Z",
+  "generated": "2026-12-01T10:36:39.234059425Z",
   "tiers": [
     {
       "key": "HT1",
@@ -8704,10 +8704,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 39,
+      "wins": 40,
       "losses": 22,
-      "kills": 818,
-      "deaths": 336,
+      "kills": 824,
+      "deaths": 337,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -8718,11 +8718,11 @@
           "deaths": 64
         },
         "aug_atl": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "losses": 1,
-          "kills": 87,
-          "deaths": 40
+          "kills": 93,
+          "deaths": 41
         },
         "dmr_atl": {
           "games": 4,
@@ -11701,9 +11701,9 @@
         "tournament": 1000
       },
       "wins": 8,
-      "losses": 7,
-      "kills": 53,
-      "deaths": 44,
+      "losses": 8,
+      "kills": 55,
+      "deaths": 49,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -11714,11 +11714,11 @@
           "deaths": 4
         },
         "aug_atl": {
-          "games": 1,
+          "games": 2,
           "wins": 1,
-          "losses": 0,
-          "kills": 2,
-          "deaths": 4
+          "losses": 1,
+          "kills": 4,
+          "deaths": 9
         },
         "p90_atl": {
           "games": 2,
@@ -17422,9 +17422,9 @@
         "tournament": 1000
       },
       "wins": 71,
-      "losses": 112,
-      "kills": 741,
-      "deaths": 976,
+      "losses": 113,
+      "kills": 745,
+      "deaths": 982,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -17435,11 +17435,11 @@
           "deaths": 80
         },
         "aug_atl": {
-          "games": 15,
+          "games": 16,
           "wins": 6,
-          "losses": 9,
-          "kills": 94,
-          "deaths": 114
+          "losses": 10,
+          "kills": 98,
+          "deaths": 120
         },
         "dmr_atl": {
           "games": 12,
