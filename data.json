@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-01T14:06:39.240763180Z",
+  "generated": "2026-12-01T14:11:39.239420949Z",
   "tiers": [
     {
       "key": "HT1",
@@ -1442,9 +1442,9 @@
         "tournament": 1000
       },
       "wins": 49,
-      "losses": 19,
-      "kills": 503,
-      "deaths": 348,
+      "losses": 20,
+      "kills": 506,
+      "deaths": 354,
       "bestStreak": 15,
       "kits": {
         "akm_atl": {
@@ -1458,8 +1458,8 @@
           "games": 19,
           "wins": 12,
           "losses": 7,
-          "kills": 141,
-          "deaths": 99
+          "kills": 143,
+          "deaths": 102
         },
         "dmr_atl": {
           "games": 7,
@@ -1483,11 +1483,11 @@
           "deaths": 13
         },
         "m1novi": {
-          "games": 18,
+          "games": 19,
           "wins": 15,
-          "losses": 3,
-          "kills": 157,
-          "deaths": 111
+          "losses": 4,
+          "kills": 158,
+          "deaths": 114
         },
         "tournament": {
           "games": 8,
@@ -14024,18 +14024,18 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 5,
+      "wins": 6,
       "losses": 8,
-      "kills": 31,
-      "deaths": 56,
+      "kills": 37,
+      "deaths": 59,
       "bestStreak": 1,
       "kits": {
         "aug_atl": {
           "games": 1,
           "wins": 0,
           "losses": 1,
-          "kills": 0,
-          "deaths": 6
+          "kills": 3,
+          "deaths": 8
         },
         "vintovka": {
           "games": 1,
@@ -14045,11 +14045,11 @@
           "deaths": 6
         },
         "m1novi": {
-          "games": 3,
-          "wins": 1,
+          "games": 4,
+          "wins": 2,
           "losses": 2,
-          "kills": 8,
-          "deaths": 18
+          "kills": 11,
+          "deaths": 19
         },
         "tournament": {
           "games": 2,
