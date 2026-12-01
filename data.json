@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-01T10:06:39.235417110Z",
+  "generated": "2026-12-01T10:11:39.240280048Z",
   "tiers": [
     {
       "key": "HT1",
@@ -8705,9 +8705,9 @@
         "tournament": 1000
       },
       "wins": 37,
-      "losses": 20,
-      "kills": 770,
-      "deaths": 318,
+      "losses": 22,
+      "kills": 772,
+      "deaths": 322,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -8732,11 +8732,11 @@
           "deaths": 25
         },
         "p90_atl": {
-          "games": 20,
+          "games": 21,
           "wins": 16,
-          "losses": 4,
-          "kills": 354,
-          "deaths": 132
+          "losses": 5,
+          "kills": 356,
+          "deaths": 135
         },
         "vintovka": {
           "games": 1,
@@ -17422,9 +17422,9 @@
         "tournament": 1000
       },
       "wins": 71,
-      "losses": 108,
-      "kills": 708,
-      "deaths": 939,
+      "losses": 110,
+      "kills": 712,
+      "deaths": 943,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -17449,11 +17449,11 @@
           "deaths": 74
         },
         "p90_atl": {
-          "games": 67,
+          "games": 68,
           "wins": 24,
-          "losses": 42,
-          "kills": 362,
-          "deaths": 439
+          "losses": 43,
+          "kills": 366,
+          "deaths": 442
         },
         "vintovka": {
           "games": 5,
@@ -18595,10 +18595,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 21,
+      "wins": 23,
       "losses": 66,
-      "kills": 500,
-      "deaths": 711,
+      "kills": 504,
+      "deaths": 713,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -18623,11 +18623,11 @@
           "deaths": 80
         },
         "p90_atl": {
-          "games": 28,
-          "wins": 5,
+          "games": 29,
+          "wins": 6,
           "losses": 23,
-          "kills": 176,
-          "deaths": 318
+          "kills": 178,
+          "deaths": 320
         },
         "vintovka": {
           "games": 2,
