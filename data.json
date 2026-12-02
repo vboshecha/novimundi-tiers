@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-02T09:36:39.236732831Z",
+  "generated": "2026-12-02T09:41:39.246010Z",
   "tiers": [
     {
       "key": "HT1",
@@ -8697,10 +8697,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 3,
+      "wins": 4,
       "losses": 18,
       "kills": 89,
-      "deaths": 261,
+      "deaths": 265,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -8725,11 +8725,11 @@
           "deaths": 27
         },
         "p90_atl": {
-          "games": 8,
-          "wins": 0,
+          "games": 9,
+          "wins": 1,
           "losses": 8,
           "kills": 41,
-          "deaths": 135
+          "deaths": 139
         }
       },
       "licensed": false
@@ -8831,7 +8831,7 @@
       },
       "wins": 42,
       "losses": 23,
-      "kills": 850,
+      "kills": 854,
       "deaths": 352,
       "bestStreak": 0,
       "kits": {
@@ -8860,7 +8860,7 @@
           "games": 24,
           "wins": 19,
           "losses": 5,
-          "kills": 413,
+          "kills": 417,
           "deaths": 153
         },
         "vintovka": {
@@ -17584,9 +17584,9 @@
         "tournament": 1000
       },
       "wins": 71,
-      "losses": 113,
-      "kills": 745,
-      "deaths": 982,
+      "losses": 114,
+      "kills": 748,
+      "deaths": 983,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -17611,11 +17611,11 @@
           "deaths": 74
         },
         "p90_atl": {
-          "games": 70,
+          "games": 71,
           "wins": 24,
-          "losses": 45,
-          "kills": 391,
-          "deaths": 473
+          "losses": 46,
+          "kills": 394,
+          "deaths": 474
         },
         "vintovka": {
           "games": 5,
@@ -18758,9 +18758,9 @@
         "tournament": 1000
       },
       "wins": 24,
-      "losses": 69,
-      "kills": 521,
-      "deaths": 754,
+      "losses": 70,
+      "kills": 522,
+      "deaths": 757,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -18785,11 +18785,11 @@
           "deaths": 80
         },
         "p90_atl": {
-          "games": 31,
+          "games": 32,
           "wins": 6,
-          "losses": 25,
-          "kills": 184,
-          "deaths": 350
+          "losses": 26,
+          "kills": 185,
+          "deaths": 353
         },
         "vintovka": {
           "games": 2,
