@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-02T19:51:39.239986513Z",
+  "generated": "2026-12-02T19:56:39.239789154Z",
   "tiers": [
     {
       "key": "HT1",
@@ -3784,10 +3784,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 4,
-      "losses": 14,
-      "kills": 23,
-      "deaths": 34,
+      "wins": 5,
+      "losses": 15,
+      "kills": 30,
+      "deaths": 37,
       "bestStreak": 0,
       "kits": {
         "dmr_atl": {
@@ -3803,6 +3803,13 @@
           "losses": 1,
           "kills": 1,
           "deaths": 3
+        },
+        "m1novi": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 4,
+          "deaths": 1
         },
         "tournament": {
           "games": 2,
@@ -7384,12 +7391,19 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 1,
-      "losses": 0,
-      "kills": 14,
-      "deaths": 7,
+      "wins": 2,
+      "losses": 1,
+      "kills": 16,
+      "deaths": 13,
       "bestStreak": 0,
       "kits": {
+        "m1novi": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 3
+        },
         "tournament": {
           "games": 1,
           "wins": 1,
@@ -11826,6 +11840,36 @@
           "losses": 1,
           "kills": 6,
           "deaths": 7
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "535f3d1e-ff08-3296-a2bb-4f2a2c6fc1de",
+      "name": "ref0n0v",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 2,
+      "kills": 3,
+      "deaths": 5,
+      "bestStreak": 0,
+      "kits": {
+        "m1novi": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 2
         }
       },
       "licensed": false
