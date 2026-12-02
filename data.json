@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-02T17:26:39.246776178Z",
+  "generated": "2026-12-02T17:31:39.242517498Z",
   "tiers": [
     {
       "key": "HT1",
@@ -1073,10 +1073,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 51,
-      "losses": 227,
-      "kills": 582,
-      "deaths": 740,
+      "wins": 52,
+      "losses": 228,
+      "kills": 587,
+      "deaths": 743,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -1099,6 +1099,13 @@
           "losses": 0,
           "kills": 12,
           "deaths": 15
+        },
+        "p90_atl": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 3,
+          "deaths": 0
         },
         "vintovka": {
           "games": 9,
@@ -2422,8 +2429,8 @@
       },
       "wins": 26,
       "losses": 98,
-      "kills": 130,
-      "deaths": 192,
+      "kills": 131,
+      "deaths": 196,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -5152,7 +5159,7 @@
       "wins": 6,
       "losses": 24,
       "kills": 68,
-      "deaths": 87,
+      "deaths": 91,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -7180,10 +7187,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 9,
-      "losses": 25,
-      "kills": 131,
-      "deaths": 165,
+      "wins": 10,
+      "losses": 26,
+      "kills": 134,
+      "deaths": 170,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -7199,6 +7206,13 @@
           "losses": 1,
           "kills": 6,
           "deaths": 8
+        },
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 0,
+          "deaths": 3
         },
         "vintovka": {
           "games": 8,
@@ -20003,8 +20017,8 @@
       },
       "wins": 26,
       "losses": 32,
-      "kills": 168,
-      "deaths": 117,
+      "kills": 176,
+      "deaths": 118,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
