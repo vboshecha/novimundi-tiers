@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-02T15:11:39.247242253Z",
+  "generated": "2026-12-02T15:16:39.237584941Z",
   "tiers": [
     {
       "key": "HT1",
@@ -2099,9 +2099,9 @@
         "tournament": 1000
       },
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "kills": 0,
-      "deaths": 1,
+      "deaths": 2,
       "bestStreak": 0,
       "kits": {},
       "licensed": false
@@ -8426,9 +8426,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 49,
+      "wins": 50,
       "losses": 44,
-      "kills": 129,
+      "kills": 131,
       "deaths": 71,
       "bestStreak": 0,
       "kits": {
@@ -17899,9 +17899,9 @@
         "tournament": 1000
       },
       "wins": 34,
-      "losses": 101,
-      "kills": 117,
-      "deaths": 193,
+      "losses": 102,
+      "kills": 118,
+      "deaths": 194,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -20854,9 +20854,9 @@
         "tournament": 1000
       },
       "wins": 27,
-      "losses": 41,
+      "losses": 42,
       "kills": 80,
-      "deaths": 90,
+      "deaths": 91,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
