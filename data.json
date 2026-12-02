@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-02T15:56:39.245621113Z",
+  "generated": "2026-12-02T16:01:39.244455906Z",
   "tiers": [
     {
       "key": "HT1",
@@ -2099,11 +2099,18 @@
         "tournament": 1000
       },
       "wins": 1,
-      "losses": 11,
-      "kills": 12,
-      "deaths": 15,
+      "losses": 12,
+      "kills": 13,
+      "deaths": 17,
       "bestStreak": 0,
       "kits": {
+        "akm_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 0,
+          "deaths": 1
+        },
         "aug_atl": {
           "games": 1,
           "wins": 0,
@@ -8463,9 +8470,9 @@
         "tournament": 1000
       },
       "wins": 55,
-      "losses": 49,
+      "losses": 50,
       "kills": 149,
-      "deaths": 80,
+      "deaths": 82,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -8473,7 +8480,7 @@
           "wins": 1,
           "losses": 1,
           "kills": 2,
-          "deaths": 1
+          "deaths": 2
         },
         "aug_atl": {
           "games": 5,
@@ -15704,7 +15711,7 @@
         "tournament": 1000
       },
       "wins": 6,
-      "losses": 13,
+      "losses": 14,
       "kills": 38,
       "deaths": 50,
       "bestStreak": 0,
@@ -17941,9 +17948,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 37,
+      "wins": 38,
       "losses": 109,
-      "kills": 125,
+      "kills": 128,
       "deaths": 205,
       "bestStreak": 0,
       "kits": {
@@ -17951,7 +17958,7 @@
           "games": 4,
           "wins": 1,
           "losses": 3,
-          "kills": 2,
+          "kills": 3,
           "deaths": 5
         },
         "aug_atl": {
@@ -20897,16 +20904,16 @@
         "tournament": 1000
       },
       "wins": 27,
-      "losses": 52,
-      "kills": 84,
-      "deaths": 106,
+      "losses": 53,
+      "kills": 85,
+      "deaths": 107,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
           "games": 3,
           "wins": 1,
           "losses": 1,
-          "kills": 20,
+          "kills": 21,
           "deaths": 15
         },
         "aug_atl": {
