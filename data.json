@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-02T09:56:39.245884257Z",
+  "generated": "2026-12-02T10:01:39.245864953Z",
   "tiers": [
     {
       "key": "HT1",
@@ -8699,8 +8699,8 @@
       },
       "wins": 5,
       "losses": 21,
-      "kills": 95,
-      "deaths": 284,
+      "kills": 98,
+      "deaths": 288,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -8714,8 +8714,8 @@
           "games": 3,
           "wins": 1,
           "losses": 2,
-          "kills": 17,
-          "deaths": 37
+          "kills": 20,
+          "deaths": 41
         },
         "dmr_atl": {
           "games": 2,
@@ -8831,8 +8831,8 @@
       },
       "wins": 45,
       "losses": 24,
-      "kills": 877,
-      "deaths": 357,
+      "kills": 880,
+      "deaths": 360,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -8846,8 +8846,8 @@
           "games": 8,
           "wins": 7,
           "losses": 1,
-          "kills": 110,
-          "deaths": 52
+          "kills": 113,
+          "deaths": 55
         },
         "dmr_atl": {
           "games": 4,
@@ -17585,8 +17585,8 @@
       },
       "wins": 73,
       "losses": 116,
-      "kills": 760,
-      "deaths": 996,
+      "kills": 764,
+      "deaths": 999,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -17600,8 +17600,8 @@
           "games": 16,
           "wins": 6,
           "losses": 10,
-          "kills": 100,
-          "deaths": 125
+          "kills": 104,
+          "deaths": 128
         },
         "dmr_atl": {
           "games": 12,
@@ -18759,8 +18759,8 @@
       },
       "wins": 26,
       "losses": 72,
-      "kills": 532,
-      "deaths": 771,
+      "kills": 535,
+      "deaths": 774,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -18774,8 +18774,8 @@
           "games": 10,
           "wins": 2,
           "losses": 7,
-          "kills": 68,
-          "deaths": 107
+          "kills": 71,
+          "deaths": 110
         },
         "dmr_atl": {
           "games": 7,
