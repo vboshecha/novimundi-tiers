@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-03T15:21:39.233200147Z",
+  "generated": "2026-12-03T16:06:39.255645004Z",
   "tiers": [
     {
       "key": "HT1",
@@ -7464,6 +7464,36 @@
       "licensed": false
     },
     {
+      "uuid": "56d58145-d396-3e15-b8a1-c4e986358231",
+      "name": "Skorpi22809",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 1,
+      "kills": 2,
+      "deaths": 4,
+      "bestStreak": 0,
+      "kits": {
+        "tournament": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 0,
+          "deaths": 2
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "0ee3399d-3701-3bcb-bb37-73b29ba182f3",
       "name": "PapaMOGGlo",
       "points": 0,
@@ -8784,6 +8814,36 @@
           "losses": 1,
           "kills": 3,
           "deaths": 5
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "7099b72a-6d81-3a85-a68a-4a6cae4fb0f9",
+      "name": "Vova670",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 3,
+      "losses": 0,
+      "kills": 2,
+      "deaths": 3,
+      "bestStreak": 0,
+      "kits": {
+        "tournament": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 2
         }
       },
       "licensed": false
@@ -10884,10 +10944,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 15,
-      "losses": 7,
-      "kills": 99,
-      "deaths": 88,
+      "wins": 16,
+      "losses": 9,
+      "kills": 103,
+      "deaths": 91,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10912,11 +10972,11 @@
           "deaths": 17
         },
         "tournament": {
-          "games": 3,
+          "games": 4,
           "wins": 3,
-          "losses": 0,
+          "losses": 1,
           "kills": 18,
-          "deaths": 11
+          "deaths": 13
         }
       },
       "licensed": false
@@ -15443,6 +15503,36 @@
           "losses": 1,
           "kills": 32,
           "deaths": 4
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "e14796fa-181e-3893-909e-61e9af6d4460",
+      "name": "Sanchys4335",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 2,
+      "kills": 5,
+      "deaths": 3,
+      "bestStreak": 0,
+      "kits": {
+        "tournament": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 5,
+          "deaths": 0
         }
       },
       "licensed": false
