@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-02T21:01:39.236515946Z",
+  "generated": "2026-12-03T15:11:39.239772245Z",
   "tiers": [
     {
       "key": "HT1",
@@ -10008,9 +10008,9 @@
         "tournament": 1000
       },
       "wins": 17,
-      "losses": 6,
-      "kills": 51,
-      "deaths": 25,
+      "losses": 8,
+      "kills": 52,
+      "deaths": 29,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10046,7 +10046,7 @@
           "wins": 0,
           "losses": 1,
           "kills": 2,
-          "deaths": 3
+          "deaths": 4
         },
         "m1novi": {
           "games": 1,
@@ -20797,6 +20797,36 @@
           "losses": 0,
           "kills": 1,
           "deaths": 6
+        }
+      },
+      "licensed": true
+    },
+    {
+      "uuid": "b09b6ed7-5ff1-3fc1-8d32-9072f01b44ac",
+      "name": "Do_manYT",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 2,
+      "losses": 0,
+      "kills": 4,
+      "deaths": 1,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 0
         }
       },
       "licensed": true
