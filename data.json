@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-26T17:44:17.858687592Z",
+  "generated": "2026-12-26T19:09:17.859171604Z",
   "tiers": [
     {
       "key": "HT1",
@@ -14586,6 +14586,28 @@
       "licensed": true
     },
     {
+      "uuid": "7e800a61-eec8-310c-ad91-10c46c4746ef",
+      "name": "Stillman",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 0,
+      "deaths": 0,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": true
+    },
+    {
       "uuid": "65ae8243-71aa-3c8f-9687-e538a5fa7054",
       "name": "FRIZZZY",
       "points": 0,
@@ -21370,6 +21392,28 @@
       "bestStreak": 0,
       "kits": {},
       "licensed": true
+    },
+    {
+      "uuid": "4fe78421-06c7-3ab1-b3ff-1a26fee137f4",
+      "name": "Art208_1245",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 0,
+      "deaths": 0,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": false
     },
     {
       "uuid": "7c49d2b2-74fb-3903-8051-33964e4189f8",
