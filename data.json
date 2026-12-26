@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-26T19:54:17.864930720Z",
+  "generated": "2026-12-26T19:59:17.864461896Z",
   "tiers": [
     {
       "key": "HT1",
@@ -18623,10 +18623,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 75,
+      "wins": 76,
       "losses": 123,
-      "kills": 842,
-      "deaths": 1064,
+      "kills": 845,
+      "deaths": 1069,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -18651,11 +18651,11 @@
           "deaths": 74
         },
         "p90_atl": {
-          "games": 77,
-          "wins": 26,
+          "games": 78,
+          "wins": 27,
           "losses": 49,
-          "kills": 426,
-          "deaths": 508
+          "kills": 429,
+          "deaths": 513
         },
         "vintovka": {
           "games": 5,
@@ -20293,6 +20293,36 @@
       "deaths": 22,
       "bestStreak": 0,
       "kits": {},
+      "licensed": false
+    },
+    {
+      "uuid": "e7b1ce41-41e0-3ee2-83ac-311ddf528c08",
+      "name": "cruaute",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 8,
+      "deaths": 8,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 8,
+          "deaths": 8
+        }
+      },
       "licensed": false
     },
     {
