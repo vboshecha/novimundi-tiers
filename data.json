@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-26T12:39:17.893496845Z",
+  "generated": "2026-12-26T12:44:17.858176547Z",
   "tiers": [
     {
       "key": "HT1",
@@ -851,10 +851,10 @@
         "m1novi": 1002,
         "tournament": 1000
       },
-      "wins": 218,
-      "losses": 572,
-      "kills": 1047,
-      "deaths": 762,
+      "wins": 219,
+      "losses": 574,
+      "kills": 1050,
+      "deaths": 766,
       "bestStreak": 17,
       "kits": {
         "akm_atl": {
@@ -893,11 +893,11 @@
           "deaths": 122
         },
         "m1novi": {
-          "games": 27,
-          "wins": 14,
-          "losses": 13,
-          "kills": 36,
-          "deaths": 32
+          "games": 30,
+          "wins": 15,
+          "losses": 15,
+          "kills": 39,
+          "deaths": 36
         },
         "tournament": {
           "games": 8,
@@ -11311,9 +11311,9 @@
         "tournament": 1000
       },
       "wins": 3,
-      "losses": 5,
-      "kills": 31,
-      "deaths": 35,
+      "losses": 8,
+      "kills": 34,
+      "deaths": 39,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -11329,6 +11329,13 @@
           "losses": 1,
           "kills": 19,
           "deaths": 13
+        },
+        "m1novi": {
+          "games": 3,
+          "wins": 0,
+          "losses": 3,
+          "kills": 3,
+          "deaths": 4
         },
         "tournament": {
           "games": 1,
@@ -21746,18 +21753,18 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 4,
-      "losses": 0,
-      "kills": 20,
-      "deaths": 3,
+      "wins": 6,
+      "losses": 1,
+      "kills": 24,
+      "deaths": 5,
       "bestStreak": 0,
       "kits": {
         "m1novi": {
-          "games": 1,
-          "wins": 1,
-          "losses": 0,
-          "kills": 1,
-          "deaths": 0
+          "games": 4,
+          "wins": 3,
+          "losses": 1,
+          "kills": 5,
+          "deaths": 2
         },
         "tournament": {
           "games": 2,
