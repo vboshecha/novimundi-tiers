@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-26T13:14:17.857679493Z",
+  "generated": "2026-12-26T15:49:17.859340217Z",
   "tiers": [
     {
       "key": "HT1",
@@ -14227,6 +14227,36 @@
       "licensed": false
     },
     {
+      "uuid": "9a31b404-5289-33fb-8daa-9bc03011b5ff",
+      "name": "dilopena",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 1,
+      "deaths": 0,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 0
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "2af2389e-791b-3bdc-ad13-313d252c4d6d",
       "name": "dakldfdadawef",
       "points": 0,
@@ -18506,6 +18536,36 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "010eea16-59cc-3d03-90e6-f8319441c5c1",
+      "name": "awence",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 0,
+      "deaths": 1,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 0,
+          "deaths": 1
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "6976e957-672c-320b-b408-5a768ed94b20",
