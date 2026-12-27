@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T22:34:17.876350257Z",
+  "generated": "2026-12-27T22:39:17.875339943Z",
   "tiers": [
     {
       "key": "HT1",
@@ -142,10 +142,10 @@
         "m1novi": 984,
         "tournament": 984
       },
-      "wins": 106,
+      "wins": 107,
       "losses": 255,
-      "kills": 1323,
-      "deaths": 825,
+      "kills": 1325,
+      "deaths": 830,
       "bestStreak": 10,
       "kits": {
         "akm_atl": {
@@ -184,11 +184,11 @@
           "deaths": 56
         },
         "m1novi": {
-          "games": 32,
-          "wins": 25,
+          "games": 33,
+          "wins": 26,
           "losses": 7,
-          "kills": 341,
-          "deaths": 164
+          "kills": 343,
+          "deaths": 169
         },
         "tournament": {
           "games": 14,
@@ -1534,9 +1534,9 @@
         "tournament": 1000
       },
       "wins": 89,
-      "losses": 39,
-      "kills": 958,
-      "deaths": 724,
+      "losses": 40,
+      "kills": 963,
+      "deaths": 726,
       "bestStreak": 15,
       "kits": {
         "akm_atl": {
@@ -1575,11 +1575,11 @@
           "deaths": 17
         },
         "m1novi": {
-          "games": 21,
+          "games": 22,
           "wins": 16,
-          "losses": 5,
-          "kills": 173,
-          "deaths": 128
+          "losses": 6,
+          "kills": 178,
+          "deaths": 130
         },
         "tournament": {
           "games": 13,
@@ -2476,9 +2476,9 @@
         "tournament": 1000
       },
       "wins": 4,
-      "losses": 23,
-      "kills": 89,
-      "deaths": 162,
+      "losses": 24,
+      "kills": 94,
+      "deaths": 163,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -2510,11 +2510,11 @@
           "deaths": 6
         },
         "m1novi": {
-          "games": 3,
+          "games": 4,
           "wins": 1,
-          "losses": 2,
-          "kills": 16,
-          "deaths": 17
+          "losses": 3,
+          "kills": 21,
+          "deaths": 18
         },
         "tournament": {
           "games": 8,
@@ -2868,6 +2868,36 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "76dfd545-6392-3ffc-a7f1-b285eb9d2197",
+      "name": "Bnd_bot_Edgh",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 2,
+      "deaths": 10,
+      "bestStreak": 0,
+      "kits": {
+        "m1novi": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 2,
+          "deaths": 10
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "173c6e32-edbd-3e7c-9ef4-c9e42a68173c",
