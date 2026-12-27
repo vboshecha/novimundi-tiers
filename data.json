@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-26T23:54:17.857339159Z",
+  "generated": "2026-12-27T02:29:17.862183548Z",
   "tiers": [
     {
       "key": "HT1",
@@ -1448,10 +1448,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 57,
+      "wins": 58,
       "losses": 32,
-      "kills": 606,
-      "deaths": 481,
+      "kills": 617,
+      "deaths": 482,
       "bestStreak": 15,
       "kits": {
         "akm_atl": {
@@ -1462,11 +1462,11 @@
           "deaths": 36
         },
         "aug_atl": {
-          "games": 24,
-          "wins": 13,
+          "games": 25,
+          "wins": 14,
           "losses": 11,
-          "kills": 168,
-          "deaths": 137
+          "kills": 174,
+          "deaths": 138
         },
         "dmr_atl": {
           "games": 8,
@@ -19596,6 +19596,36 @@
       "deaths": 30,
       "bestStreak": 0,
       "kits": {},
+      "licensed": false
+    },
+    {
+      "uuid": "71cefdf3-8a6c-39ef-9505-d1c133612edc",
+      "name": "Bashkir_115",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 1,
+      "deaths": 11,
+      "bestStreak": 0,
+      "kits": {
+        "aug_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 6
+        }
+      },
       "licensed": false
     },
     {
