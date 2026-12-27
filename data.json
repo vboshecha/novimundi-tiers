@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T15:09:17.880866335Z",
+  "generated": "2026-12-27T15:14:17.875007155Z",
   "tiers": [
     {
       "key": "HT1",
@@ -1498,18 +1498,18 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 80,
+      "wins": 82,
       "losses": 34,
-      "kills": 756,
-      "deaths": 560,
+      "kills": 763,
+      "deaths": 561,
       "bestStreak": 15,
       "kits": {
         "akm_atl": {
-          "games": 7,
-          "wins": 4,
+          "games": 8,
+          "wins": 5,
           "losses": 3,
-          "kills": 60,
-          "deaths": 42
+          "kills": 66,
+          "deaths": 43
         },
         "aug_atl": {
           "games": 29,
@@ -3763,8 +3763,8 @@
       },
       "wins": 0,
       "losses": 2,
-      "kills": 6,
-      "deaths": 26,
+      "kills": 9,
+      "deaths": 31,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10209,8 +10209,8 @@
       },
       "wins": 1,
       "losses": 7,
-      "kills": 41,
-      "deaths": 69,
+      "kills": 47,
+      "deaths": 73,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -11583,8 +11583,8 @@
       },
       "wins": 11,
       "losses": 20,
-      "kills": 128,
-      "deaths": 136,
+      "kills": 132,
+      "deaths": 141,
       "bestStreak": 3,
       "kits": {
         "akm_atl": {
@@ -12108,8 +12108,8 @@
       },
       "wins": 9,
       "losses": 4,
-      "kills": 84,
-      "deaths": 61,
+      "kills": 89,
+      "deaths": 65,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
@@ -15586,11 +15586,18 @@
         "tournament": 1000
       },
       "wins": 4,
-      "losses": 10,
-      "kills": 68,
-      "deaths": 91,
+      "losses": 12,
+      "kills": 69,
+      "deaths": 98,
       "bestStreak": 1,
       "kits": {
+        "akm_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 6
+        },
         "aug_atl": {
           "games": 3,
           "wins": 1,
