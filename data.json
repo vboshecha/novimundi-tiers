@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T18:39:17.867533916Z",
+  "generated": "2026-12-27T18:44:17.883760421Z",
   "tiers": [
     {
       "key": "HT1",
@@ -4030,6 +4030,36 @@
       "licensed": false
     },
     {
+      "uuid": "f0faabec-ee35-3606-9c05-1e544dfd958d",
+      "name": "ETO_TUMyP_990",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 2,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 2,
+          "deaths": 2
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "25b18d3e-a63d-3863-a806-36e57a745343",
       "name": "travakas",
       "points": 0,
@@ -5093,6 +5123,36 @@
       "bestStreak": 0,
       "kits": {},
       "licensed": true
+    },
+    {
+      "uuid": "c3bc27ae-087b-3687-bec7-b215a15efe1d",
+      "name": "IIyIIsENDen",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 3,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 3,
+          "deaths": 2
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "0d3a41e2-d144-3ac6-a241-8e85a968f37e",
@@ -8006,6 +8066,36 @@
           "losses": 1,
           "kills": 0,
           "deaths": 1
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "3cb3b24d-5678-3f28-862f-f3fd007fe07a",
+      "name": "XXUltimate57",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 1,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {
+        "vintovka": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 2
         }
       },
       "licensed": false
