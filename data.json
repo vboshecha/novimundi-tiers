@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T20:39:17.862452602Z",
+  "generated": "2026-12-27T20:44:17.865253292Z",
   "tiers": [
     {
       "key": "HT1",
@@ -144,8 +144,8 @@
       },
       "wins": 101,
       "losses": 253,
-      "kills": 1232,
-      "deaths": 764,
+      "kills": 1236,
+      "deaths": 771,
       "bestStreak": 10,
       "kits": {
         "akm_atl": {
