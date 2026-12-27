@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T12:19:17.865785885Z",
+  "generated": "2026-12-27T12:24:17.863897449Z",
   "tiers": [
     {
       "key": "HT1",
@@ -10121,9 +10121,9 @@
         "tournament": 1000
       },
       "wins": 6,
-      "losses": 13,
-      "kills": 81,
-      "deaths": 130,
+      "losses": 14,
+      "kills": 85,
+      "deaths": 140,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -10162,11 +10162,11 @@
           "deaths": 2
         },
         "m1novi": {
-          "games": 1,
+          "games": 2,
           "wins": 1,
-          "losses": 0,
-          "kills": 7,
-          "deaths": 8
+          "losses": 1,
+          "kills": 11,
+          "deaths": 18
         },
         "tournament": {
           "games": 1,
@@ -19298,10 +19298,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 89,
+      "wins": 90,
       "losses": 107,
-      "kills": 739,
-      "deaths": 611,
+      "kills": 747,
+      "deaths": 617,
       "bestStreak": 6,
       "kits": {
         "akm_atl": {
@@ -19340,11 +19340,11 @@
           "deaths": 22
         },
         "m1novi": {
-          "games": 7,
-          "wins": 5,
+          "games": 8,
+          "wins": 6,
           "losses": 2,
-          "kills": 28,
-          "deaths": 20
+          "kills": 36,
+          "deaths": 26
         },
         "tournament": {
           "games": 17,
@@ -22289,9 +22289,9 @@
         "tournament": 1000
       },
       "wins": 2,
-      "losses": 3,
-      "kills": 53,
-      "deaths": 82,
+      "losses": 4,
+      "kills": 63,
+      "deaths": 88,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -22309,11 +22309,11 @@
           "deaths": 27
         },
         "m1novi": {
-          "games": 0,
+          "games": 1,
           "wins": 0,
-          "losses": 0,
-          "kills": 1,
-          "deaths": 7
+          "losses": 1,
+          "kills": 11,
+          "deaths": 13
         }
       },
       "licensed": false
