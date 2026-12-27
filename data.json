@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T17:09:17.867455803Z",
+  "generated": "2026-12-27T17:14:17.877975553Z",
   "tiers": [
     {
       "key": "HT1",
@@ -18979,10 +18979,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 78,
+      "wins": 79,
       "losses": 128,
-      "kills": 871,
-      "deaths": 1106,
+      "kills": 873,
+      "deaths": 1109,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -19007,11 +19007,11 @@
           "deaths": 74
         },
         "p90_atl": {
-          "games": 81,
-          "wins": 27,
+          "games": 82,
+          "wins": 28,
           "losses": 52,
-          "kills": 442,
-          "deaths": 528
+          "kills": 444,
+          "deaths": 531
         },
         "vintovka": {
           "games": 5,
@@ -19953,6 +19953,36 @@
       "bestStreak": 0,
       "kits": {},
       "licensed": false
+    },
+    {
+      "uuid": "dd75f44b-e913-3a3e-9e31-35b1f51c8a49",
+      "name": "FlawlessTRX",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 2,
+      "deaths": 10,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 2,
+          "deaths": 10
+        }
+      },
+      "licensed": true
     },
     {
       "uuid": "71cefdf3-8a6c-39ef-9505-d1c133612edc",
@@ -22668,9 +22698,9 @@
         "tournament": 1000
       },
       "wins": 4,
-      "losses": 5,
-      "kills": 68,
-      "deaths": 96,
+      "losses": 6,
+      "kills": 73,
+      "deaths": 97,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -22681,11 +22711,11 @@
           "deaths": 40
         },
         "p90_atl": {
-          "games": 3,
+          "games": 4,
           "wins": 2,
-          "losses": 0,
-          "kills": 30,
-          "deaths": 31
+          "losses": 1,
+          "kills": 35,
+          "deaths": 32
         },
         "m1novi": {
           "games": 1,
