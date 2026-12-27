@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T18:14:17.868486769Z",
+  "generated": "2026-12-27T18:19:17.903609050Z",
   "tiers": [
     {
       "key": "HT1",
@@ -507,7 +507,7 @@
       },
       "wins": 33,
       "losses": 175,
-      "kills": 568,
+      "kills": 574,
       "deaths": 318,
       "bestStreak": 5,
       "kits": {
@@ -550,7 +550,7 @@
           "games": 3,
           "wins": 3,
           "losses": 0,
-          "kills": 20,
+          "kills": 26,
           "deaths": 12
         }
       },
@@ -2470,7 +2470,7 @@
       },
       "wins": 2,
       "losses": 13,
-      "kills": 37,
+      "kills": 43,
       "deaths": 66,
       "bestStreak": 0,
       "kits": {
@@ -2506,7 +2506,7 @@
           "games": 4,
           "wins": 0,
           "losses": 4,
-          "kills": 7,
+          "kills": 13,
           "deaths": 12
         }
       },
@@ -11426,7 +11426,7 @@
       },
       "wins": 20,
       "losses": 12,
-      "kills": 175,
+      "kills": 178,
       "deaths": 106,
       "bestStreak": 0,
       "kits": {
@@ -11455,7 +11455,7 @@
           "games": 5,
           "wins": 4,
           "losses": 1,
-          "kills": 21,
+          "kills": 24,
           "deaths": 13
         }
       },
@@ -13361,7 +13361,7 @@
       "wins": 10,
       "losses": 7,
       "kills": 181,
-      "deaths": 116,
+      "deaths": 118,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -13397,7 +13397,7 @@
           "wins": 2,
           "losses": 3,
           "kills": 19,
-          "deaths": 19
+          "deaths": 21
         }
       },
       "licensed": true
@@ -14121,8 +14121,8 @@
       },
       "wins": 3,
       "losses": 4,
-      "kills": 44,
-      "deaths": 53,
+      "kills": 48,
+      "deaths": 55,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -14150,8 +14150,8 @@
           "games": 3,
           "wins": 2,
           "losses": 1,
-          "kills": 13,
-          "deaths": 12
+          "kills": 17,
+          "deaths": 14
         }
       },
       "licensed": false
@@ -19023,8 +19023,8 @@
       },
       "wins": 87,
       "losses": 130,
-      "kills": 933,
-      "deaths": 1149,
+      "kills": 935,
+      "deaths": 1154,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -19073,8 +19073,8 @@
           "games": 8,
           "wins": 5,
           "losses": 3,
-          "kills": 26,
-          "deaths": 44
+          "kills": 28,
+          "deaths": 49
         }
       },
       "licensed": false
@@ -22334,8 +22334,8 @@
       },
       "wins": 12,
       "losses": 17,
-      "kills": 93,
-      "deaths": 178,
+      "kills": 95,
+      "deaths": 183,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -22377,8 +22377,8 @@
           "games": 7,
           "wins": 2,
           "losses": 5,
-          "kills": 9,
-          "deaths": 23
+          "kills": 11,
+          "deaths": 28
         }
       },
       "licensed": false
@@ -22784,7 +22784,7 @@
       "wins": 7,
       "losses": 8,
       "kills": 86,
-      "deaths": 114,
+      "deaths": 119,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -22827,7 +22827,7 @@
           "wins": 1,
           "losses": 1,
           "kills": 0,
-          "deaths": 3
+          "deaths": 8
         }
       },
       "licensed": false
