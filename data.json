@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T13:29:17.922372069Z",
+  "generated": "2026-12-27T13:34:17.917856809Z",
   "tiers": [
     {
       "key": "HT1",
@@ -445,10 +445,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 6,
+      "wins": 7,
       "losses": 2,
-      "kills": 59,
-      "deaths": 45,
+      "kills": 61,
+      "deaths": 47,
       "bestStreak": 4,
       "kits": {
         "akm_atl": {
@@ -473,11 +473,11 @@
           "deaths": 0
         },
         "tournament": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 4,
-          "deaths": 0
+          "kills": 6,
+          "deaths": 2
         }
       },
       "licensed": true
@@ -498,10 +498,10 @@
         "m1novi": 1016,
         "tournament": 1000
       },
-      "wins": 31,
+      "wins": 32,
       "losses": 175,
-      "kills": 559,
-      "deaths": 311,
+      "kills": 564,
+      "deaths": 312,
       "bestStreak": 5,
       "kits": {
         "akm_atl": {
@@ -540,11 +540,11 @@
           "deaths": 2
         },
         "tournament": {
-          "games": 1,
-          "wins": 1,
+          "games": 2,
+          "wins": 2,
           "losses": 0,
-          "kills": 11,
-          "deaths": 5
+          "kills": 16,
+          "deaths": 6
         }
       },
       "licensed": true
@@ -698,9 +698,9 @@
         "tournament": 1016
       },
       "wins": 97,
-      "losses": 284,
-      "kills": 587,
-      "deaths": 648,
+      "losses": 285,
+      "kills": 588,
+      "deaths": 652,
       "bestStreak": 18,
       "kits": {
         "aug_atl": {
@@ -739,11 +739,11 @@
           "deaths": 94
         },
         "tournament": {
-          "games": 12,
+          "games": 13,
           "wins": 6,
-          "losses": 6,
-          "kills": 28,
-          "deaths": 29
+          "losses": 7,
+          "kills": 29,
+          "deaths": 33
         }
       },
       "licensed": false
@@ -793,10 +793,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 34,
+      "wins": 35,
       "losses": 18,
-      "kills": 377,
-      "deaths": 219,
+      "kills": 378,
+      "deaths": 220,
       "bestStreak": 10,
       "kits": {
         "akm_atl": {
@@ -842,11 +842,11 @@
           "deaths": 3
         },
         "tournament": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 1,
-          "deaths": 3
+          "kills": 2,
+          "deaths": 4
         }
       },
       "licensed": true
@@ -1243,9 +1243,9 @@
         "tournament": 1000
       },
       "wins": 38,
-      "losses": 228,
-      "kills": 482,
-      "deaths": 560,
+      "losses": 229,
+      "kills": 483,
+      "deaths": 564,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
@@ -1291,11 +1291,11 @@
           "deaths": 11
         },
         "tournament": {
-          "games": 8,
+          "games": 9,
           "wins": 2,
-          "losses": 6,
-          "kills": 10,
-          "deaths": 33
+          "losses": 7,
+          "kills": 11,
+          "deaths": 37
         }
       },
       "licensed": true
@@ -1491,10 +1491,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 72,
+      "wins": 73,
       "losses": 33,
       "kills": 699,
-      "deaths": 519,
+      "deaths": 520,
       "bestStreak": 15,
       "kits": {
         "akm_atl": {
@@ -1540,11 +1540,11 @@
           "deaths": 127
         },
         "tournament": {
-          "games": 9,
-          "wins": 6,
+          "games": 10,
+          "wins": 7,
           "losses": 3,
           "kills": 84,
-          "deaths": 61
+          "deaths": 62
         }
       },
       "licensed": false
@@ -8804,17 +8804,17 @@
         "tournament": 1000
       },
       "wins": 0,
-      "losses": 2,
+      "losses": 3,
       "kills": 26,
-      "deaths": 36,
+      "deaths": 40,
       "bestStreak": 0,
       "kits": {
         "tournament": {
-          "games": 0,
+          "games": 1,
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "kills": 0,
-          "deaths": 4
+          "deaths": 8
         }
       },
       "licensed": true
@@ -10201,7 +10201,7 @@
         "tournament": 1000
       },
       "wins": 7,
-      "losses": 20,
+      "losses": 21,
       "kills": 151,
       "deaths": 242,
       "bestStreak": 1,
@@ -10249,9 +10249,9 @@
           "deaths": 18
         },
         "tournament": {
-          "games": 4,
+          "games": 5,
           "wins": 1,
-          "losses": 3,
+          "losses": 4,
           "kills": 11,
           "deaths": 16
         }
@@ -12557,18 +12557,18 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 0,
+      "wins": 1,
       "losses": 1,
-      "kills": 14,
-      "deaths": 15,
+      "kills": 24,
+      "deaths": 16,
       "bestStreak": 0,
       "kits": {
         "tournament": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 5,
-          "deaths": 2
+          "kills": 15,
+          "deaths": 3
         }
       },
       "licensed": true
@@ -13252,9 +13252,9 @@
         "tournament": 1000
       },
       "wins": 2,
-      "losses": 4,
-      "kills": 123,
-      "deaths": 75,
+      "losses": 5,
+      "kills": 124,
+      "deaths": 79,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -13265,11 +13265,11 @@
           "deaths": 1
         },
         "tournament": {
-          "games": 2,
+          "games": 3,
           "wins": 1,
-          "losses": 1,
-          "kills": 7,
-          "deaths": 7
+          "losses": 2,
+          "kills": 8,
+          "deaths": 11
         }
       },
       "licensed": true
@@ -13991,9 +13991,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 0,
+      "wins": 1,
       "losses": 2,
-      "kills": 18,
+      "kills": 20,
       "deaths": 26,
       "bestStreak": 0,
       "kits": {
@@ -14005,10 +14005,10 @@
           "deaths": 6
         },
         "tournament": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 2,
+          "kills": 4,
           "deaths": 1
         }
       },
@@ -15456,7 +15456,7 @@
         "tournament": 1000
       },
       "wins": 2,
-      "losses": 13,
+      "losses": 14,
       "kills": 80,
       "deaths": 138,
       "bestStreak": 0,
@@ -15490,9 +15490,9 @@
           "deaths": 3
         },
         "tournament": {
-          "games": 2,
+          "games": 3,
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "kills": 6,
           "deaths": 6
         }
@@ -15513,9 +15513,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 1,
+      "wins": 2,
       "losses": 5,
-      "kills": 31,
+      "kills": 35,
       "deaths": 43,
       "bestStreak": 1,
       "kits": {
@@ -15541,10 +15541,10 @@
           "deaths": 15
         },
         "tournament": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 5,
+          "kills": 9,
           "deaths": 1
         }
       },
@@ -18062,9 +18062,9 @@
         "tournament": 1000
       },
       "wins": 0,
-      "losses": 3,
-      "kills": 93,
-      "deaths": 97,
+      "losses": 4,
+      "kills": 94,
+      "deaths": 101,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -18075,11 +18075,11 @@
           "deaths": 4
         },
         "tournament": {
-          "games": 0,
+          "games": 1,
           "wins": 0,
-          "losses": 0,
-          "kills": 3,
-          "deaths": 4
+          "losses": 1,
+          "kills": 4,
+          "deaths": 8
         }
       },
       "licensed": false
@@ -19504,9 +19504,9 @@
         "tournament": 1000
       },
       "wins": 92,
-      "losses": 112,
-      "kills": 851,
-      "deaths": 702,
+      "losses": 113,
+      "kills": 853,
+      "deaths": 706,
       "bestStreak": 6,
       "kits": {
         "akm_atl": {
@@ -19552,11 +19552,11 @@
           "deaths": 26
         },
         "tournament": {
-          "games": 20,
+          "games": 21,
           "wins": 13,
-          "losses": 7,
-          "kills": 78,
-          "deaths": 56
+          "losses": 8,
+          "kills": 80,
+          "deaths": 60
         }
       },
       "licensed": true
@@ -21474,15 +21474,15 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 2,
+      "wins": 3,
       "losses": 4,
       "kills": 91,
       "deaths": 89,
       "bestStreak": 0,
       "kits": {
         "tournament": {
-          "games": 2,
-          "wins": 1,
+          "games": 3,
+          "wins": 2,
           "losses": 1,
           "kills": 9,
           "deaths": 5
