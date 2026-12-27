@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T11:54:17.858225403Z",
+  "generated": "2026-12-27T12:04:17.859681234Z",
   "tiers": [
     {
       "key": "HT1",
@@ -2375,6 +2375,36 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "6992bb04-a97a-32f0-8948-186c3216924b",
+      "name": "bogdan67__",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 1,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 2
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "265d936d-86d8-315d-bcb8-248848346ada",
@@ -10091,9 +10121,9 @@
         "tournament": 1000
       },
       "wins": 6,
-      "losses": 12,
-      "kills": 75,
-      "deaths": 108,
+      "losses": 13,
+      "kills": 77,
+      "deaths": 117,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -10116,6 +10146,13 @@
           "losses": 1,
           "kills": 2,
           "deaths": 6
+        },
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 0,
+          "kills": 2,
+          "deaths": 9
         },
         "vintovka": {
           "games": 1,
@@ -22251,10 +22288,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 1,
+      "wins": 2,
       "losses": 3,
-      "kills": 34,
-      "deaths": 69,
+      "kills": 45,
+      "deaths": 72,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -22265,11 +22302,11 @@
           "deaths": 40
         },
         "p90_atl": {
-          "games": 2,
-          "wins": 1,
+          "games": 3,
+          "wins": 2,
           "losses": 0,
-          "kills": 7,
-          "deaths": 21
+          "kills": 18,
+          "deaths": 24
         }
       },
       "licensed": false
