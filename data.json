@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T16:39:17.864070716Z",
+  "generated": "2026-12-27T16:44:17.863843632Z",
   "tiers": [
     {
       "key": "HT1",
@@ -446,17 +446,17 @@
         "tournament": 1000
       },
       "wins": 8,
-      "losses": 3,
-      "kills": 64,
-      "deaths": 59,
+      "losses": 6,
+      "kills": 69,
+      "deaths": 66,
       "bestStreak": 4,
       "kits": {
         "akm_atl": {
-          "games": 2,
+          "games": 3,
           "wins": 2,
-          "losses": 0,
-          "kills": 10,
-          "deaths": 6
+          "losses": 1,
+          "kills": 11,
+          "deaths": 7
         },
         "aug_atl": {
           "games": 3,
@@ -466,18 +466,18 @@
           "deaths": 8
         },
         "dmr_atl": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
-          "losses": 1,
-          "kills": 0,
-          "deaths": 7
+          "losses": 2,
+          "kills": 4,
+          "deaths": 12
         },
         "p90_atl": {
-          "games": 1,
+          "games": 2,
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "kills": 1,
-          "deaths": 0
+          "deaths": 1
         },
         "tournament": {
           "games": 2,
@@ -657,18 +657,32 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 3,
+      "wins": 6,
       "losses": 1,
-      "kills": 22,
-      "deaths": 13,
-      "bestStreak": 2,
+      "kills": 29,
+      "deaths": 18,
+      "bestStreak": 5,
       "kits": {
-        "dmr_atl": {
-          "games": 2,
-          "wins": 2,
+        "akm_atl": {
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 13,
-          "deaths": 5
+          "kills": 1,
+          "deaths": 1
+        },
+        "dmr_atl": {
+          "games": 3,
+          "wins": 3,
+          "losses": 0,
+          "kills": 18,
+          "deaths": 9
+        },
+        "p90_atl": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 0
         },
         "vintovka": {
           "games": 1,
