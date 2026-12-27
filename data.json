@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T19:04:17.902067317Z",
+  "generated": "2026-12-27T19:09:17.899701331Z",
   "tiers": [
     {
       "key": "HT1",
@@ -507,8 +507,8 @@
       },
       "wins": 36,
       "losses": 176,
-      "kills": 623,
-      "deaths": 342,
+      "kills": 626,
+      "deaths": 345,
       "bestStreak": 5,
       "kits": {
         "akm_atl": {
@@ -557,8 +557,8 @@
           "games": 5,
           "wins": 5,
           "losses": 0,
-          "kills": 35,
-          "deaths": 16
+          "kills": 38,
+          "deaths": 19
         }
       },
       "licensed": true
@@ -2477,8 +2477,8 @@
       },
       "wins": 4,
       "losses": 15,
-      "kills": 52,
-      "deaths": 95,
+      "kills": 53,
+      "deaths": 99,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -2513,8 +2513,8 @@
           "games": 6,
           "wins": 1,
           "losses": 5,
-          "kills": 14,
-          "deaths": 22
+          "kills": 15,
+          "deaths": 26
         }
       },
       "licensed": false
@@ -11565,8 +11565,8 @@
       },
       "wins": 23,
       "losses": 13,
-      "kills": 210,
-      "deaths": 140,
+      "kills": 211,
+      "deaths": 143,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -11608,8 +11608,8 @@
           "games": 7,
           "wins": 6,
           "losses": 1,
-          "kills": 35,
-          "deaths": 16
+          "kills": 36,
+          "deaths": 19
         }
       },
       "licensed": false
@@ -12819,8 +12819,8 @@
       },
       "wins": 3,
       "losses": 2,
-      "kills": 75,
-      "deaths": 44,
+      "kills": 84,
+      "deaths": 45,
       "bestStreak": 0,
       "kits": {
         "p90_atl": {
@@ -12834,8 +12834,8 @@
           "games": 3,
           "wins": 3,
           "losses": 0,
-          "kills": 39,
-          "deaths": 10
+          "kills": 48,
+          "deaths": 11
         }
       },
       "licensed": true
@@ -13520,8 +13520,8 @@
       },
       "wins": 11,
       "losses": 10,
-      "kills": 224,
-      "deaths": 174,
+      "kills": 227,
+      "deaths": 178,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -13556,8 +13556,8 @@
           "games": 7,
           "wins": 3,
           "losses": 4,
-          "kills": 27,
-          "deaths": 30
+          "kills": 30,
+          "deaths": 34
         }
       },
       "licensed": true
@@ -14281,8 +14281,8 @@
       },
       "wins": 4,
       "losses": 7,
-      "kills": 93,
-      "deaths": 106,
+      "kills": 94,
+      "deaths": 110,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -14310,8 +14310,8 @@
           "games": 5,
           "wins": 3,
           "losses": 2,
-          "kills": 21,
-          "deaths": 23
+          "kills": 22,
+          "deaths": 27
         }
       },
       "licensed": false
@@ -19703,8 +19703,8 @@
       },
       "wins": 0,
       "losses": 4,
-      "kills": 39,
-      "deaths": 46,
+      "kills": 42,
+      "deaths": 51,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -19725,8 +19725,8 @@
           "games": 2,
           "wins": 0,
           "losses": 2,
-          "kills": 3,
-          "deaths": 15
+          "kills": 6,
+          "deaths": 20
         }
       },
       "licensed": true
@@ -19865,8 +19865,8 @@
       },
       "wins": 93,
       "losses": 116,
-      "kills": 909,
-      "deaths": 740,
+      "kills": 917,
+      "deaths": 741,
       "bestStreak": 6,
       "kits": {
         "akm_atl": {
@@ -19915,8 +19915,8 @@
           "games": 23,
           "wins": 14,
           "losses": 9,
-          "kills": 101,
-          "deaths": 70
+          "kills": 109,
+          "deaths": 71
         }
       },
       "licensed": true
@@ -22539,7 +22539,7 @@
       "wins": 12,
       "losses": 21,
       "kills": 114,
-      "deaths": 236,
+      "deaths": 240,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -22582,7 +22582,7 @@
           "wins": 2,
           "losses": 7,
           "kills": 14,
-          "deaths": 38
+          "deaths": 42
         }
       },
       "licensed": false
