@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T09:54:17.882989879Z",
+  "generated": "2026-12-28T09:59:17.886020331Z",
   "tiers": [
     {
       "key": "HT1",
@@ -505,10 +505,10 @@
         "m1novi": 1016,
         "tournament": 1000
       },
-      "wins": 43,
+      "wins": 44,
       "losses": 177,
-      "kills": 708,
-      "deaths": 383,
+      "kills": 711,
+      "deaths": 384,
       "bestStreak": 5,
       "kits": {
         "akm_atl": {
@@ -732,10 +732,10 @@
         "m1novi": 1058,
         "tournament": 1016
       },
-      "wins": 100,
+      "wins": 101,
       "losses": 296,
-      "kills": 666,
-      "deaths": 721,
+      "kills": 673,
+      "deaths": 722,
       "bestStreak": 18,
       "kits": {
         "akm_atl": {
@@ -1287,7 +1287,7 @@
       "wins": 38,
       "losses": 231,
       "kills": 487,
-      "deaths": 571,
+      "deaths": 572,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
@@ -2475,10 +2475,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 8,
+      "wins": 9,
       "losses": 30,
       "kills": 144,
-      "deaths": 215,
+      "deaths": 219,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -6721,9 +6721,9 @@
         "tournament": 1000
       },
       "wins": 38,
-      "losses": 69,
-      "kills": 447,
-      "deaths": 574,
+      "losses": 70,
+      "kills": 448,
+      "deaths": 577,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -12862,9 +12862,9 @@
         "tournament": 1000
       },
       "wins": 17,
-      "losses": 5,
-      "kills": 228,
-      "deaths": 117,
+      "losses": 6,
+      "kills": 231,
+      "deaths": 120,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -17893,9 +17893,9 @@
         "tournament": 1000
       },
       "wins": 121,
-      "losses": 61,
-      "kills": 1126,
-      "deaths": 691,
+      "losses": 62,
+      "kills": 1128,
+      "deaths": 694,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
