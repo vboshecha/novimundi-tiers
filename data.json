@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T16:34:17.864120174Z",
+  "generated": "2026-12-28T16:39:17.870294538Z",
   "tiers": [
     {
       "key": "HT1",
@@ -10535,9 +10535,9 @@
         "tournament": 1000
       },
       "wins": 7,
-      "losses": 21,
-      "kills": 155,
-      "deaths": 249,
+      "losses": 22,
+      "kills": 160,
+      "deaths": 250,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -14484,7 +14484,7 @@
       "wins": 8,
       "losses": 18,
       "kills": 168,
-      "deaths": 223,
+      "deaths": 224,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -14534,7 +14534,7 @@
           "wins": 6,
           "losses": 4,
           "kills": 48,
-          "deaths": 54
+          "deaths": 55
         }
       },
       "licensed": false
@@ -19385,6 +19385,28 @@
       "licensed": true
     },
     {
+      "uuid": "1d2cf705-62c4-3a35-a183-f52c8a9082d9",
+      "name": "Clx_st1nger",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 8,
+      "deaths": 9,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": false
+    },
+    {
       "uuid": "5d384c8c-0f30-369b-860c-fa0370221a71",
       "name": "dampers2009",
       "points": 0,
@@ -19561,7 +19583,7 @@
       },
       "wins": 94,
       "losses": 143,
-      "kills": 1041,
+      "kills": 1042,
       "deaths": 1273,
       "bestStreak": 7,
       "kits": {
@@ -19611,7 +19633,7 @@
           "games": 16,
           "wins": 7,
           "losses": 9,
-          "kills": 45,
+          "kills": 46,
           "deaths": 94
         }
       },
