@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T05:54:17.864560617Z",
+  "generated": "2026-12-28T05:59:17.865006049Z",
   "tiers": [
     {
       "key": "HT1",
@@ -5365,18 +5365,18 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 22,
-      "losses": 7,
-      "kills": 94,
-      "deaths": 47,
+      "wins": 23,
+      "losses": 8,
+      "kills": 98,
+      "deaths": 52,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
-          "games": 3,
-          "wins": 2,
+          "games": 4,
+          "wins": 3,
           "losses": 1,
-          "kills": 11,
-          "deaths": 5
+          "kills": 13,
+          "deaths": 6
         },
         "aug_atl": {
           "games": 4,
@@ -5400,11 +5400,11 @@
           "deaths": 8
         },
         "vintovka": {
-          "games": 1,
+          "games": 2,
           "wins": 1,
-          "losses": 0,
-          "kills": 2,
-          "deaths": 0
+          "losses": 1,
+          "kills": 3,
+          "deaths": 3
         },
         "tournament": {
           "games": 1,
@@ -23136,6 +23136,43 @@
           "losses": 0,
           "kills": 1,
           "deaths": 3
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "3a5e554d-f01e-3fcf-9a73-2aa3b0165fa3",
+      "name": "maxim14335",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 1,
+      "kills": 5,
+      "deaths": 5,
+      "bestStreak": 0,
+      "kits": {
+        "akm_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 3
+        },
+        "vintovka": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 3,
+          "deaths": 1
         }
       },
       "licensed": false
