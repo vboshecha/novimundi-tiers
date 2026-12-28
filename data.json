@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-27T22:59:17.858475509Z",
+  "generated": "2026-12-28T05:34:17.859214965Z",
   "tiers": [
     {
       "key": "HT1",
@@ -19000,6 +19000,36 @@
       "licensed": true
     },
     {
+      "uuid": "c5934fcf-5b49-3d64-8688-ec64d686062a",
+      "name": "lusa123",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 4,
+      "deaths": 6,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 4,
+          "deaths": 6
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "158c46c5-6b69-39bc-ac6e-92e1ed948cb2",
       "name": "Kehaaa",
       "points": 0,
@@ -19246,10 +19276,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 89,
+      "wins": 90,
       "losses": 132,
-      "kills": 987,
-      "deaths": 1195,
+      "kills": 993,
+      "deaths": 1199,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -19274,11 +19304,11 @@
           "deaths": 74
         },
         "p90_atl": {
-          "games": 85,
-          "wins": 31,
+          "games": 86,
+          "wins": 32,
           "losses": 52,
-          "kills": 466,
-          "deaths": 544
+          "kills": 472,
+          "deaths": 548
         },
         "vintovka": {
           "games": 6,
