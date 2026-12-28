@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T05:34:17.859214965Z",
+  "generated": "2026-12-28T05:39:17.859628761Z",
   "tiers": [
     {
       "key": "HT1",
@@ -19014,17 +19014,17 @@
         "tournament": 1000
       },
       "wins": 0,
-      "losses": 1,
-      "kills": 4,
-      "deaths": 6,
+      "losses": 2,
+      "kills": 6,
+      "deaths": 16,
       "bestStreak": 0,
       "kits": {
         "p90_atl": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
-          "losses": 1,
-          "kills": 4,
-          "deaths": 6
+          "losses": 2,
+          "kills": 6,
+          "deaths": 16
         }
       },
       "licensed": false
@@ -19276,10 +19276,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 90,
+      "wins": 91,
       "losses": 132,
-      "kills": 993,
-      "deaths": 1199,
+      "kills": 1008,
+      "deaths": 1200,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -19304,11 +19304,11 @@
           "deaths": 74
         },
         "p90_atl": {
-          "games": 86,
-          "wins": 32,
+          "games": 87,
+          "wins": 33,
           "losses": 52,
-          "kills": 472,
-          "deaths": 548
+          "kills": 487,
+          "deaths": 549
         },
         "vintovka": {
           "games": 6,
@@ -23050,6 +23050,36 @@
         }
       },
       "licensed": false
+    },
+    {
+      "uuid": "cfc32510-384a-3c12-8b9f-111b5bbf2013",
+      "name": "bandovec",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 3,
+      "deaths": 9,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 3,
+          "deaths": 9
+        }
+      },
+      "licensed": true
     },
     {
       "uuid": "a1011efb-472d-39c2-b0cb-ab941bc6b628",
