@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T19:49:17.869762705Z",
+  "generated": "2026-12-28T19:54:17.867446363Z",
   "tiers": [
     {
       "key": "HT1",
@@ -1548,17 +1548,17 @@
         "tournament": 1000
       },
       "wins": 93,
-      "losses": 60,
-      "kills": 1108,
-      "deaths": 900,
+      "losses": 61,
+      "kills": 1112,
+      "deaths": 903,
       "bestStreak": 15,
       "kits": {
         "akm_atl": {
-          "games": 11,
+          "games": 12,
           "wins": 6,
-          "losses": 4,
-          "kills": 107,
-          "deaths": 85
+          "losses": 5,
+          "kills": 111,
+          "deaths": 88
         },
         "aug_atl": {
           "games": 33,
@@ -9711,8 +9711,8 @@
       },
       "wins": 2,
       "losses": 3,
-      "kills": 20,
-      "deaths": 15,
+      "kills": 26,
+      "deaths": 19,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -9726,8 +9726,8 @@
           "games": 1,
           "wins": 0,
           "losses": 1,
-          "kills": 2,
-          "deaths": 7
+          "kills": 8,
+          "deaths": 11
         }
       },
       "licensed": false
@@ -11785,8 +11785,8 @@
       },
       "wins": 31,
       "losses": 18,
-      "kills": 300,
-      "deaths": 225,
+      "kills": 304,
+      "deaths": 231,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -11828,8 +11828,8 @@
           "games": 11,
           "wins": 10,
           "losses": 1,
-          "kills": 69,
-          "deaths": 34
+          "kills": 73,
+          "deaths": 40
         }
       },
       "licensed": false
@@ -22769,18 +22769,18 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 1,
+      "wins": 2,
       "losses": 1,
-      "kills": 9,
-      "deaths": 1,
-      "bestStreak": 1,
+      "kills": 12,
+      "deaths": 5,
+      "bestStreak": 2,
       "kits": {
         "akm_atl": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 3,
-          "deaths": 0
+          "kills": 6,
+          "deaths": 4
         }
       },
       "licensed": false
