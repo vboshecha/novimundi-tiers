@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T16:44:17.871143034Z",
+  "generated": "2026-12-28T16:49:17.866590677Z",
   "tiers": [
     {
       "key": "HT1",
@@ -10535,9 +10535,9 @@
         "tournament": 1000
       },
       "wins": 7,
-      "losses": 22,
-      "kills": 165,
-      "deaths": 251,
+      "losses": 23,
+      "kills": 166,
+      "deaths": 252,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -10565,8 +10565,8 @@
           "games": 1,
           "wins": 0,
           "losses": 0,
-          "kills": 2,
-          "deaths": 15
+          "kills": 3,
+          "deaths": 16
         },
         "vintovka": {
           "games": 1,
@@ -10576,9 +10576,9 @@
           "deaths": 2
         },
         "m1novi": {
-          "games": 2,
+          "games": 3,
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "kills": 16,
           "deaths": 19
         },
@@ -10664,6 +10664,43 @@
       "bestStreak": 0,
       "kits": {},
       "licensed": false
+    },
+    {
+      "uuid": "15826a3e-4cf5-3ba0-9674-d2d1737a9c6e",
+      "name": "nektoshkaoff",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 4,
+      "deaths": 6,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 0,
+          "deaths": 1
+        },
+        "m1novi": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 4,
+          "deaths": 5
+        }
+      },
+      "licensed": true
     },
     {
       "uuid": "4dfef293-a3cb-3ae5-addd-a37f5733a488",
@@ -22165,6 +22202,43 @@
       "deaths": 0,
       "bestStreak": 0,
       "kits": {},
+      "licensed": false
+    },
+    {
+      "uuid": "313c3647-7ec1-34fa-91ab-29a6b72c052c",
+      "name": "seriniibiznesmen",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 7,
+      "deaths": 9,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 0
+        },
+        "m1novi": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 6,
+          "deaths": 9
+        }
+      },
       "licensed": false
     },
     {
