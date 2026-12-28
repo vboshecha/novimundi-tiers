@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T09:49:17.878481066Z",
+  "generated": "2026-12-28T09:54:17.882989879Z",
   "tiers": [
     {
       "key": "HT1",
@@ -506,9 +506,9 @@
         "tournament": 1000
       },
       "wins": 43,
-      "losses": 176,
-      "kills": 702,
-      "deaths": 381,
+      "losses": 177,
+      "kills": 708,
+      "deaths": 383,
       "bestStreak": 5,
       "kits": {
         "akm_atl": {
@@ -547,11 +547,11 @@
           "deaths": 42
         },
         "m1novi": {
-          "games": 8,
+          "games": 9,
           "wins": 6,
-          "losses": 2,
-          "kills": 30,
-          "deaths": 20
+          "losses": 3,
+          "kills": 31,
+          "deaths": 21
         },
         "tournament": {
           "games": 8,
@@ -733,9 +733,9 @@
         "tournament": 1016
       },
       "wins": 100,
-      "losses": 295,
-      "kills": 664,
-      "deaths": 718,
+      "losses": 296,
+      "kills": 666,
+      "deaths": 721,
       "bestStreak": 18,
       "kits": {
         "akm_atl": {
@@ -774,11 +774,11 @@
           "deaths": 22
         },
         "m1novi": {
-          "games": 77,
+          "games": 78,
           "wins": 62,
-          "losses": 15,
-          "kills": 130,
-          "deaths": 105
+          "losses": 16,
+          "kills": 131,
+          "deaths": 106
         },
         "tournament": {
           "games": 20,
@@ -2476,9 +2476,9 @@
         "tournament": 1000
       },
       "wins": 8,
-      "losses": 29,
-      "kills": 137,
-      "deaths": 214,
+      "losses": 30,
+      "kills": 144,
+      "deaths": 215,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -2510,11 +2510,11 @@
           "deaths": 6
         },
         "m1novi": {
-          "games": 6,
+          "games": 7,
           "wins": 1,
-          "losses": 5,
+          "losses": 6,
           "kills": 33,
-          "deaths": 38
+          "deaths": 39
         },
         "tournament": {
           "games": 12,
@@ -6721,9 +6721,9 @@
         "tournament": 1000
       },
       "wins": 38,
-      "losses": 68,
-      "kills": 444,
-      "deaths": 568,
+      "losses": 69,
+      "kills": 447,
+      "deaths": 574,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -6762,11 +6762,11 @@
           "deaths": 10
         },
         "m1novi": {
-          "games": 3,
+          "games": 4,
           "wins": 1,
-          "losses": 2,
-          "kills": 14,
-          "deaths": 13
+          "losses": 3,
+          "kills": 16,
+          "deaths": 14
         },
         "tournament": {
           "games": 9,
@@ -12861,10 +12861,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 16,
+      "wins": 17,
       "losses": 5,
-      "kills": 224,
-      "deaths": 113,
+      "kills": 228,
+      "deaths": 117,
       "bestStreak": 0,
       "kits": {
         "aug_atl": {
@@ -12882,10 +12882,10 @@
           "deaths": 26
         },
         "m1novi": {
-          "games": 2,
-          "wins": 1,
+          "games": 3,
+          "wins": 2,
           "losses": 1,
-          "kills": 27,
+          "kills": 30,
           "deaths": 21
         },
         "tournament": {
@@ -17893,9 +17893,9 @@
         "tournament": 1000
       },
       "wins": 121,
-      "losses": 60,
-      "kills": 1125,
-      "deaths": 686,
+      "losses": 61,
+      "kills": 1126,
+      "deaths": 691,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -17934,11 +17934,11 @@
           "deaths": 24
         },
         "m1novi": {
-          "games": 5,
+          "games": 6,
           "wins": 4,
-          "losses": 1,
+          "losses": 2,
           "kills": 27,
-          "deaths": 13
+          "deaths": 14
         },
         "tournament": {
           "games": 8,
@@ -19335,9 +19335,9 @@
         "tournament": 1000
       },
       "wins": 94,
-      "losses": 142,
+      "losses": 143,
       "kills": 1041,
-      "deaths": 1271,
+      "deaths": 1273,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -19376,11 +19376,11 @@
           "deaths": 26
         },
         "m1novi": {
-          "games": 5,
+          "games": 6,
           "wins": 2,
-          "losses": 3,
+          "losses": 4,
           "kills": 29,
-          "deaths": 27
+          "deaths": 29
         },
         "tournament": {
           "games": 16,
