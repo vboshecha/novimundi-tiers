@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T20:24:17.860842048Z",
+  "generated": "2026-12-28T20:29:17.862854783Z",
   "tiers": [
     {
       "key": "HT1",
@@ -849,10 +849,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 39,
+      "wins": 40,
       "losses": 23,
-      "kills": 460,
-      "deaths": 288,
+      "kills": 491,
+      "deaths": 306,
       "bestStreak": 10,
       "kits": {
         "akm_atl": {
@@ -2490,9 +2490,9 @@
         "tournament": 1000
       },
       "wins": 13,
-      "losses": 37,
-      "kills": 194,
-      "deaths": 311,
+      "losses": 38,
+      "kills": 204,
+      "deaths": 333,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -13788,7 +13788,7 @@
         "tournament": 1000
       },
       "wins": 11,
-      "losses": 15,
+      "losses": 16,
       "kills": 264,
       "deaths": 222,
       "bestStreak": 0,
@@ -20107,6 +20107,28 @@
           "deaths": 13
         }
       },
+      "licensed": false
+    },
+    {
+      "uuid": "f0a4ddd6-798a-3038-a122-6bff9eefd671",
+      "name": "ChiterkaSG",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 4,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {},
       "licensed": false
     },
     {
