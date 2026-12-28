@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T17:39:17.903392303Z",
+  "generated": "2026-12-28T17:44:17.871162974Z",
   "tiers": [
     {
       "key": "HT1",
@@ -579,9 +579,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 8,
+      "wins": 9,
       "losses": 81,
-      "kills": 135,
+      "kills": 136,
       "deaths": 125,
       "bestStreak": 0,
       "kits": {
@@ -836,9 +836,9 @@
         "tournament": 1000
       },
       "wins": 36,
-      "losses": 20,
-      "kills": 395,
-      "deaths": 240,
+      "losses": 21,
+      "kills": 397,
+      "deaths": 241,
       "bestStreak": 10,
       "kits": {
         "akm_atl": {
@@ -1534,7 +1534,7 @@
         "tournament": 1000
       },
       "wins": 92,
-      "losses": 54,
+      "losses": 55,
       "kills": 1068,
       "deaths": 848,
       "bestStreak": 15,
@@ -2476,7 +2476,7 @@
         "tournament": 1000
       },
       "wins": 10,
-      "losses": 34,
+      "losses": 35,
       "kills": 165,
       "deaths": 267,
       "bestStreak": 0,
@@ -16119,10 +16119,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 5,
+      "wins": 6,
       "losses": 12,
       "kills": 82,
-      "deaths": 105,
+      "deaths": 106,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -20366,7 +20366,7 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 101,
+      "wins": 102,
       "losses": 122,
       "kills": 1086,
       "deaths": 885,
@@ -23428,9 +23428,9 @@
         "tournament": 1000
       },
       "wins": 0,
-      "losses": 2,
-      "kills": 5,
-      "deaths": 12,
+      "losses": 3,
+      "kills": 8,
+      "deaths": 15,
       "bestStreak": 0,
       "kits": {
         "tournament": {
@@ -23471,6 +23471,28 @@
           "deaths": 4
         }
       },
+      "licensed": true
+    },
+    {
+      "uuid": "3fe44ad3-3eae-3a93-940e-806bb5fe2731",
+      "name": "itskekoff",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 11,
+      "deaths": 13,
+      "bestStreak": 0,
+      "kits": {},
       "licensed": true
     },
     {
