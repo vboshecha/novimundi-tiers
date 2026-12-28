@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T11:54:17.896518038Z",
+  "generated": "2026-12-28T11:59:17.865441114Z",
   "tiers": [
     {
       "key": "HT1",
@@ -507,8 +507,8 @@
       },
       "wins": 52,
       "losses": 180,
-      "kills": 795,
-      "deaths": 433,
+      "kills": 799,
+      "deaths": 438,
       "bestStreak": 6,
       "kits": {
         "akm_atl": {
@@ -536,8 +536,8 @@
           "games": 1,
           "wins": 1,
           "losses": 0,
-          "kills": 15,
-          "deaths": 11
+          "kills": 19,
+          "deaths": 16
         },
         "vintovka": {
           "games": 12,
@@ -10476,10 +10476,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 2,
+      "wins": 3,
       "losses": 10,
-      "kills": 73,
-      "deaths": 106,
+      "kills": 76,
+      "deaths": 107,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10504,11 +10504,11 @@
           "deaths": 7
         },
         "vintovka": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 4,
-          "deaths": 8
+          "kills": 7,
+          "deaths": 9
         },
         "tournament": {
           "games": 1,
@@ -11872,9 +11872,9 @@
         "tournament": 1000
       },
       "wins": 15,
-      "losses": 22,
-      "kills": 166,
-      "deaths": 169,
+      "losses": 23,
+      "kills": 171,
+      "deaths": 174,
       "bestStreak": 3,
       "kits": {
         "akm_atl": {
@@ -11906,11 +11906,11 @@
           "deaths": 26
         },
         "vintovka": {
-          "games": 0,
+          "games": 1,
           "wins": 0,
-          "losses": 0,
-          "kills": 11,
-          "deaths": 6
+          "losses": 1,
+          "kills": 16,
+          "deaths": 11
         },
         "m1novi": {
           "games": 6,
@@ -12404,7 +12404,7 @@
         "tournament": 1000
       },
       "wins": 13,
-      "losses": 6,
+      "losses": 7,
       "kills": 137,
       "deaths": 93,
       "bestStreak": 2,
@@ -12431,9 +12431,9 @@
           "deaths": 2
         },
         "vintovka": {
-          "games": 0,
+          "games": 1,
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "kills": 10,
           "deaths": 10
         },
@@ -14103,8 +14103,8 @@
       },
       "wins": 4,
       "losses": 8,
-      "kills": 29,
-      "deaths": 36,
+      "kills": 34,
+      "deaths": 40,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
@@ -14127,6 +14127,13 @@
           "losses": 1,
           "kills": 2,
           "deaths": 0
+        },
+        "p90_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 5,
+          "deaths": 4
         },
         "vintovka": {
           "games": 1,
@@ -18337,10 +18344,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 0,
+      "wins": 1,
       "losses": 2,
-      "kills": 13,
-      "deaths": 32,
+      "kills": 15,
+      "deaths": 33,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -18358,11 +18365,11 @@
           "deaths": 12
         },
         "vintovka": {
-          "games": 0,
-          "wins": 0,
+          "games": 1,
+          "wins": 1,
           "losses": 0,
-          "kills": 5,
-          "deaths": 7
+          "kills": 7,
+          "deaths": 8
         }
       },
       "licensed": false
@@ -23481,10 +23488,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 8,
+      "wins": 9,
       "losses": 10,
       "kills": 131,
-      "deaths": 159,
+      "deaths": 162,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -23509,11 +23516,11 @@
           "deaths": 61
         },
         "vintovka": {
-          "games": 1,
-          "wins": 1,
+          "games": 2,
+          "wins": 2,
           "losses": 0,
           "kills": 7,
-          "deaths": 7
+          "deaths": 10
         },
         "m1novi": {
           "games": 2,
