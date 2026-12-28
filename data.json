@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T20:29:17.862854783Z",
+  "generated": "2026-12-28T20:34:17.862036390Z",
   "tiers": [
     {
       "key": "HT1",
@@ -851,8 +851,8 @@
       },
       "wins": 40,
       "losses": 23,
-      "kills": 491,
-      "deaths": 306,
+      "kills": 502,
+      "deaths": 313,
       "bestStreak": 10,
       "kits": {
         "akm_atl": {
@@ -2437,6 +2437,28 @@
         }
       },
       "licensed": false
+    },
+    {
+      "uuid": "734fbdf7-7c7f-38f5-a16a-7f976a9cfe0f",
+      "name": "Autumn_Leaf",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 0,
+      "deaths": 1,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": true
     },
     {
       "uuid": "04794bbd-cf36-37a8-ab2c-599b638dee01",
@@ -14021,9 +14043,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 2,
+      "wins": 3,
       "losses": 14,
-      "kills": 26,
+      "kills": 27,
       "deaths": 46,
       "bestStreak": 0,
       "kits": {
@@ -20125,8 +20147,8 @@
       },
       "wins": 0,
       "losses": 1,
-      "kills": 4,
-      "deaths": 2,
+      "kills": 12,
+      "deaths": 21,
       "bestStreak": 0,
       "kits": {},
       "licensed": false
