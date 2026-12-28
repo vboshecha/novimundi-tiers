@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T17:44:17.871162974Z",
+  "generated": "2026-12-28T17:49:17.881367681Z",
   "tiers": [
     {
       "key": "HT1",
@@ -23489,8 +23489,8 @@
       },
       "wins": 1,
       "losses": 0,
-      "kills": 11,
-      "deaths": 13,
+      "kills": 23,
+      "deaths": 25,
       "bestStreak": 0,
       "kits": {},
       "licensed": true
