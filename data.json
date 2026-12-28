@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-28T23:24:17.866923341Z",
+  "generated": "2026-12-28T23:29:17.861016790Z",
   "tiers": [
     {
       "key": "HT1",
@@ -9740,9 +9740,9 @@
         "tournament": 1000
       },
       "wins": 10,
-      "losses": 23,
-      "kills": 91,
-      "deaths": 86,
+      "losses": 25,
+      "kills": 98,
+      "deaths": 94,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -9760,11 +9760,11 @@
           "deaths": 7
         },
         "tournament": {
-          "games": 14,
+          "games": 16,
           "wins": 5,
-          "losses": 9,
-          "kills": 34,
-          "deaths": 36
+          "losses": 11,
+          "kills": 41,
+          "deaths": 44
         }
       },
       "licensed": false
@@ -11820,10 +11820,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 51,
+      "wins": 53,
       "losses": 27,
-      "kills": 383,
-      "deaths": 284,
+      "kills": 392,
+      "deaths": 286,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -11862,11 +11862,11 @@
           "deaths": 27
         },
         "tournament": {
-          "games": 25,
-          "wins": 18,
+          "games": 27,
+          "wins": 20,
           "losses": 7,
-          "kills": 105,
-          "deaths": 72
+          "kills": 114,
+          "deaths": 74
         }
       },
       "licensed": false
@@ -23246,9 +23246,9 @@
         "tournament": 1000
       },
       "wins": 17,
-      "losses": 40,
-      "kills": 184,
-      "deaths": 364,
+      "losses": 42,
+      "kills": 187,
+      "deaths": 373,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -23287,11 +23287,11 @@
           "deaths": 27
         },
         "tournament": {
-          "games": 18,
+          "games": 20,
           "wins": 4,
-          "losses": 14,
-          "kills": 42,
-          "deaths": 90
+          "losses": 16,
+          "kills": 45,
+          "deaths": 99
         }
       },
       "licensed": false
