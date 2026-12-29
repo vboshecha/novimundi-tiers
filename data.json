@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-29T00:59:17.860713220Z",
+  "generated": "2026-12-29T08:54:17.862857291Z",
   "tiers": [
     {
       "key": "HT1",
@@ -445,10 +445,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 10,
+      "wins": 11,
       "losses": 9,
-      "kills": 73,
-      "deaths": 70,
+      "kills": 74,
+      "deaths": 71,
       "bestStreak": 4,
       "kits": {
         "akm_atl": {
@@ -459,11 +459,11 @@
           "deaths": 8
         },
         "aug_atl": {
-          "games": 5,
-          "wins": 4,
+          "games": 6,
+          "wins": 5,
           "losses": 1,
-          "kills": 26,
-          "deaths": 11
+          "kills": 27,
+          "deaths": 12
         },
         "dmr_atl": {
           "games": 2,
@@ -21023,6 +21023,36 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "5d669351-53fd-3968-b30e-5370b3411954",
+      "name": "deko_gazan",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 1,
+      "deaths": 1,
+      "bestStreak": 0,
+      "kits": {
+        "aug_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 1
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "8a3b00eb-1a9e-38c9-81b7-7df9d3a689a2",
