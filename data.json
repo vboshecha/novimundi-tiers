@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-29T19:49:17.865765899Z",
+  "generated": "2026-12-29T19:54:17.867405667Z",
   "tiers": [
     {
       "key": "HT1",
@@ -505,10 +505,10 @@
         "m1novi": 1058,
         "tournament": 1000
       },
-      "wins": 70,
+      "wins": 71,
       "losses": 191,
-      "kills": 1078,
-      "deaths": 481,
+      "kills": 1096,
+      "deaths": 488,
       "bestStreak": 6,
       "kits": {
         "akm_atl": {
@@ -3337,9 +3337,9 @@
         "tournament": 1000
       },
       "wins": 31,
-      "losses": 62,
-      "kills": 236,
-      "deaths": 331,
+      "losses": 69,
+      "kills": 241,
+      "deaths": 332,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -6197,9 +6197,9 @@
         "tournament": 1000
       },
       "wins": 24,
-      "losses": 74,
-      "kills": 195,
-      "deaths": 212,
+      "losses": 79,
+      "kills": 197,
+      "deaths": 215,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10580,9 +10580,9 @@
         "tournament": 1000
       },
       "wins": 0,
-      "losses": 21,
-      "kills": 5,
-      "deaths": 32,
+      "losses": 30,
+      "kills": 7,
+      "deaths": 39,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -13343,9 +13343,9 @@
         "tournament": 1000
       },
       "wins": 34,
-      "losses": 15,
-      "kills": 412,
-      "deaths": 275,
+      "losses": 16,
+      "kills": 430,
+      "deaths": 292,
       "bestStreak": 6,
       "kits": {
         "akm_atl": {
@@ -17223,9 +17223,9 @@
         "tournament": 1000
       },
       "wins": 19,
-      "losses": 28,
-      "kills": 254,
-      "deaths": 280,
+      "losses": 29,
+      "kills": 265,
+      "deaths": 303,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
@@ -17839,9 +17839,9 @@
         "tournament": 1000
       },
       "wins": 57,
-      "losses": 77,
-      "kills": 403,
-      "deaths": 340,
+      "losses": 86,
+      "kills": 408,
+      "deaths": 343,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
