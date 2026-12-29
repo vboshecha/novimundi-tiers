@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-29T16:14:17.884476948Z",
+  "generated": "2026-12-29T16:19:17.890962920Z",
   "tiers": [
     {
       "key": "HT1",
@@ -11939,7 +11939,7 @@
       },
       "wins": 79,
       "losses": 41,
-      "kills": 587,
+      "kills": 591,
       "deaths": 393,
       "bestStreak": 1,
       "kits": {
@@ -11989,7 +11989,7 @@
           "games": 54,
           "wins": 39,
           "losses": 15,
-          "kills": 259,
+          "kills": 263,
           "deaths": 140
         }
       },
@@ -17342,7 +17342,7 @@
       "wins": 5,
       "losses": 19,
       "kills": 90,
-      "deaths": 93,
+      "deaths": 94,
       "bestStreak": 0,
       "kits": {
         "tournament": {
@@ -17350,7 +17350,7 @@
           "wins": 3,
           "losses": 11,
           "kills": 59,
-          "deaths": 50
+          "deaths": 51
         }
       },
       "licensed": false
@@ -21295,7 +21295,7 @@
       "wins": 12,
       "losses": 14,
       "kills": 60,
-      "deaths": 78,
+      "deaths": 79,
       "bestStreak": 0,
       "kits": {
         "tournament": {
@@ -21303,7 +21303,7 @@
           "wins": 12,
           "losses": 11,
           "kills": 45,
-          "deaths": 63
+          "deaths": 64
         }
       },
       "licensed": false
@@ -23277,7 +23277,7 @@
       "wins": 11,
       "losses": 21,
       "kills": 70,
-      "deaths": 110,
+      "deaths": 112,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -23306,7 +23306,7 @@
           "wins": 6,
           "losses": 15,
           "kills": 51,
-          "deaths": 86
+          "deaths": 88
         }
       },
       "licensed": false
@@ -23626,8 +23626,8 @@
       },
       "wins": 23,
       "losses": 58,
-      "kills": 231,
-      "deaths": 443,
+      "kills": 232,
+      "deaths": 444,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -23669,8 +23669,8 @@
           "games": 39,
           "wins": 10,
           "losses": 29,
-          "kills": 83,
-          "deaths": 156
+          "kills": 84,
+          "deaths": 157
         }
       },
       "licensed": false
