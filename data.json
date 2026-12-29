@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-29T21:24:17.867086656Z",
+  "generated": "2026-12-29T21:29:17.870862795Z",
   "tiers": [
     {
       "key": "HT1",
@@ -142,10 +142,10 @@
         "m1novi": 984,
         "tournament": 984
       },
-      "wins": 134,
+      "wins": 135,
       "losses": 260,
-      "kills": 1545,
-      "deaths": 969,
+      "kills": 1556,
+      "deaths": 973,
       "bestStreak": 23,
       "kits": {
         "akm_atl": {
@@ -184,11 +184,11 @@
           "deaths": 56
         },
         "m1novi": {
-          "games": 37,
-          "wins": 30,
+          "games": 38,
+          "wins": 31,
           "losses": 7,
-          "kills": 404,
-          "deaths": 193
+          "kills": 415,
+          "deaths": 197
         },
         "tournament": {
           "games": 19,
@@ -1430,11 +1430,11 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 0,
+      "wins": 1,
       "losses": 2,
-      "kills": 23,
-      "deaths": 23,
-      "bestStreak": 0,
+      "kills": 25,
+      "deaths": 26,
+      "bestStreak": 1,
       "kits": {
         "m1novi": {
           "games": 1,
@@ -2528,9 +2528,9 @@
         "tournament": 1000
       },
       "wins": 18,
-      "losses": 40,
-      "kills": 266,
-      "deaths": 384,
+      "losses": 41,
+      "kills": 270,
+      "deaths": 395,
       "bestStreak": 3,
       "kits": {
         "akm_atl": {
@@ -2562,11 +2562,11 @@
           "deaths": 6
         },
         "m1novi": {
-          "games": 12,
+          "games": 13,
           "wins": 4,
-          "losses": 8,
-          "kills": 56,
-          "deaths": 58
+          "losses": 9,
+          "kills": 60,
+          "deaths": 69
         },
         "tournament": {
           "games": 18,
@@ -9220,9 +9220,9 @@
         "tournament": 1000
       },
       "wins": 1,
-      "losses": 0,
-      "kills": 3,
-      "deaths": 3,
+      "losses": 1,
+      "kills": 6,
+      "deaths": 5,
       "bestStreak": 1,
       "kits": {
         "m1novi": {
