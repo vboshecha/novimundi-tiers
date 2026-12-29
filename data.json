@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-29T17:09:17.862651524Z",
+  "generated": "2026-12-29T17:14:17.864204828Z",
   "tiers": [
     {
       "key": "HT1",
@@ -17355,8 +17355,8 @@
       },
       "wins": 8,
       "losses": 28,
-      "kills": 137,
-      "deaths": 166,
+      "kills": 145,
+      "deaths": 189,
       "bestStreak": 0,
       "kits": {
         "p90_atl": {
