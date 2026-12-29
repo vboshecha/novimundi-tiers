@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-29T00:54:17.870978769Z",
+  "generated": "2026-12-29T00:59:17.860713220Z",
   "tiers": [
     {
       "key": "HT1",
@@ -142,10 +142,10 @@
         "m1novi": 984,
         "tournament": 984
       },
-      "wins": 118,
+      "wins": 119,
       "losses": 255,
-      "kills": 1424,
-      "deaths": 876,
+      "kills": 1437,
+      "deaths": 877,
       "bestStreak": 11,
       "kits": {
         "akm_atl": {
@@ -184,11 +184,11 @@
           "deaths": 56
         },
         "m1novi": {
-          "games": 36,
-          "wins": 29,
+          "games": 37,
+          "wins": 30,
           "losses": 7,
-          "kills": 391,
-          "deaths": 192
+          "kills": 404,
+          "deaths": 193
         },
         "tournament": {
           "games": 15,
@@ -1548,9 +1548,9 @@
         "tournament": 1000
       },
       "wins": 93,
-      "losses": 68,
+      "losses": 69,
       "kills": 1143,
-      "deaths": 957,
+      "deaths": 963,
       "bestStreak": 15,
       "kits": {
         "akm_atl": {
@@ -1589,11 +1589,11 @@
           "deaths": 23
         },
         "m1novi": {
-          "games": 31,
+          "games": 32,
           "wins": 17,
-          "losses": 14,
+          "losses": 15,
           "kills": 231,
-          "deaths": 201
+          "deaths": 207
         },
         "tournament": {
           "games": 15,
@@ -2965,9 +2965,9 @@
         "tournament": 1000
       },
       "wins": 15,
-      "losses": 21,
-      "kills": 353,
-      "deaths": 275,
+      "losses": 22,
+      "kills": 354,
+      "deaths": 282,
       "bestStreak": 2,
       "kits": {
         "akm_atl": {
@@ -2999,11 +2999,11 @@
           "deaths": 8
         },
         "m1novi": {
-          "games": 14,
+          "games": 15,
           "wins": 9,
-          "losses": 5,
-          "kills": 174,
-          "deaths": 92
+          "losses": 6,
+          "kills": 175,
+          "deaths": 99
         },
         "tournament": {
           "games": 5,
