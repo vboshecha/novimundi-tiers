@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-29T10:29:17.869199298Z",
+  "generated": "2026-12-29T10:34:17.865913298Z",
   "tiers": [
     {
       "key": "HT1",
@@ -6794,10 +6794,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 40,
-      "losses": 73,
-      "kills": 467,
-      "deaths": 594,
+      "wins": 41,
+      "losses": 75,
+      "kills": 472,
+      "deaths": 596,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -6843,10 +6843,10 @@
           "deaths": 14
         },
         "tournament": {
-          "games": 13,
-          "wins": 6,
+          "games": 14,
+          "wins": 7,
           "losses": 7,
-          "kills": 44,
+          "kills": 47,
           "deaths": 62
         }
       },
@@ -18249,10 +18249,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 122,
-      "losses": 63,
-      "kills": 1139,
-      "deaths": 703,
+      "wins": 123,
+      "losses": 65,
+      "kills": 1142,
+      "deaths": 707,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -18298,11 +18298,11 @@
           "deaths": 14
         },
         "tournament": {
-          "games": 9,
+          "games": 10,
           "wins": 3,
-          "losses": 6,
-          "kills": 46,
-          "deaths": 35
+          "losses": 7,
+          "kills": 48,
+          "deaths": 38
         }
       },
       "licensed": false
@@ -19779,10 +19779,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 100,
-      "losses": 151,
-      "kills": 1103,
-      "deaths": 1348,
+      "wins": 102,
+      "losses": 152,
+      "kills": 1104,
+      "deaths": 1351,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -19828,11 +19828,11 @@
           "deaths": 29
         },
         "tournament": {
-          "games": 24,
-          "wins": 12,
+          "games": 25,
+          "wins": 13,
           "losses": 12,
           "kills": 71,
-          "deaths": 128
+          "deaths": 130
         }
       },
       "licensed": false
