@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-30T07:24:17.858477021Z",
+  "generated": "2026-12-30T08:34:17.859031873Z",
   "tiers": [
     {
       "key": "HT1",
@@ -7518,6 +7518,28 @@
       "licensed": false
     },
     {
+      "uuid": "a85c9048-83f5-3edf-b3d8-1be8ebc86cff",
+      "name": "DamilkaBikgg",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 1,
+      "deaths": 1,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": false
+    },
+    {
       "uuid": "8eb0b501-cdff-3325-81f8-56144663b6d8",
       "name": "Monica_95",
       "points": 0,
@@ -12781,6 +12803,28 @@
       "losses": 1,
       "kills": 0,
       "deaths": 3,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": false
+    },
+    {
+      "uuid": "002ad013-7550-309e-84ee-08f97f065d32",
+      "name": "xUltraPrx",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 1,
+      "deaths": 1,
       "bestStreak": 0,
       "kits": {},
       "licensed": false
