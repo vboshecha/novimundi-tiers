@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-30T18:39:17.867024064Z",
+  "generated": "2026-12-30T18:44:17.866173082Z",
   "tiers": [
     {
       "key": "HT1",
@@ -7838,9 +7838,9 @@
         "tournament": 1000
       },
       "wins": 1,
-      "losses": 3,
-      "kills": 19,
-      "deaths": 28,
+      "losses": 4,
+      "kills": 30,
+      "deaths": 34,
       "bestStreak": 1,
       "kits": {
         "m1novi": {
@@ -7851,11 +7851,11 @@
           "deaths": 11
         },
         "tournament": {
-          "games": 3,
+          "games": 4,
           "wins": 1,
-          "losses": 2,
-          "kills": 14,
-          "deaths": 17
+          "losses": 3,
+          "kills": 25,
+          "deaths": 23
         }
       },
       "licensed": false
@@ -20481,9 +20481,9 @@
         "tournament": 1000
       },
       "wins": 112,
-      "losses": 176,
-      "kills": 1221,
-      "deaths": 1544,
+      "losses": 177,
+      "kills": 1229,
+      "deaths": 1551,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -20529,11 +20529,11 @@
           "deaths": 30
         },
         "tournament": {
-          "games": 40,
+          "games": 41,
           "wins": 17,
-          "losses": 23,
-          "kills": 110,
-          "deaths": 206
+          "losses": 24,
+          "kills": 118,
+          "deaths": 213
         }
       },
       "licensed": false
@@ -24665,10 +24665,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 9,
+      "wins": 10,
       "losses": 13,
-      "kills": 136,
-      "deaths": 181,
+      "kills": 139,
+      "deaths": 190,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -24707,11 +24707,11 @@
           "deaths": 14
         },
         "tournament": {
-          "games": 3,
-          "wins": 1,
+          "games": 4,
+          "wins": 2,
           "losses": 2,
-          "kills": 0,
-          "deaths": 10
+          "kills": 3,
+          "deaths": 19
         }
       },
       "licensed": false
