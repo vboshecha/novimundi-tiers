@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-30T20:59:17.865688215Z",
+  "generated": "2026-12-30T21:04:17.857536951Z",
   "tiers": [
     {
       "key": "HT1",
@@ -8787,6 +8787,43 @@
         }
       },
       "licensed": false
+    },
+    {
+      "uuid": "3dc4a0e7-8e2d-38e8-87aa-24361635a4c0",
+      "name": "ShadowDragon30",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 20,
+      "deaths": 32,
+      "bestStreak": 0,
+      "kits": {
+        "akm_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 4,
+          "deaths": 4
+        },
+        "p90_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 5,
+          "deaths": 13
+        }
+      },
+      "licensed": true
     },
     {
       "uuid": "e20873e2-772d-3a80-9c65-a6da0b555f3d",
@@ -22621,11 +22658,11 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
-      "kills": 29,
+      "kills": 30,
       "deaths": 16,
-      "bestStreak": 0,
+      "bestStreak": 1,
       "kits": {
         "akm_atl": {
           "games": 0,
