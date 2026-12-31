@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-31T18:29:17.864089672Z",
+  "generated": "2026-12-31T18:34:17.859131583Z",
   "tiers": [
     {
       "key": "HT1",
@@ -746,9 +746,9 @@
         "m1novi": 1058,
         "tournament": 1016
       },
-      "wins": 112,
+      "wins": 113,
       "losses": 302,
-      "kills": 747,
+      "kills": 748,
       "deaths": 777,
       "bestStreak": 18,
       "kits": {
@@ -795,10 +795,10 @@
           "deaths": 118
         },
         "tournament": {
-          "games": 23,
-          "wins": 8,
+          "games": 24,
+          "wins": 9,
           "losses": 15,
-          "kills": 94,
+          "kills": 95,
           "deaths": 90
         }
       },
@@ -1298,7 +1298,7 @@
         "m1novi": 983,
         "tournament": 1000
       },
-      "wins": 48,
+      "wins": 49,
       "losses": 252,
       "kills": 607,
       "deaths": 748,
@@ -1347,8 +1347,8 @@
           "deaths": 30
         },
         "tournament": {
-          "games": 24,
-          "wins": 10,
+          "games": 25,
+          "wins": 11,
           "losses": 14,
           "kills": 68,
           "deaths": 110
@@ -20576,9 +20576,9 @@
         "tournament": 1000
       },
       "wins": 117,
-      "losses": 188,
+      "losses": 189,
       "kills": 1278,
-      "deaths": 1611,
+      "deaths": 1612,
       "bestStreak": 7,
       "kits": {
         "akm_atl": {
@@ -20624,11 +20624,11 @@
           "deaths": 50
         },
         "tournament": {
-          "games": 45,
+          "games": 46,
           "wins": 18,
-          "losses": 27,
+          "losses": 28,
           "kills": 141,
-          "deaths": 241
+          "deaths": 242
         }
       },
       "licensed": false
@@ -23494,7 +23494,7 @@
         "tournament": 1000
       },
       "wins": 14,
-      "losses": 9,
+      "losses": 10,
       "kills": 155,
       "deaths": 148,
       "bestStreak": 3,
@@ -23528,9 +23528,9 @@
           "deaths": 30
         },
         "tournament": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
-          "losses": 2,
+          "losses": 3,
           "kills": 26,
           "deaths": 24
         }
