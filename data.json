@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-31T15:29:17.869987204Z",
+  "generated": "2026-12-31T15:34:17.868884216Z",
   "tiers": [
     {
       "key": "HT1",
@@ -2337,8 +2337,8 @@
       },
       "wins": 6,
       "losses": 13,
-      "kills": 103,
-      "deaths": 154,
+      "kills": 108,
+      "deaths": 162,
       "bestStreak": 3,
       "kits": {
         "akm_atl": {
@@ -2352,8 +2352,8 @@
           "games": 1,
           "wins": 0,
           "losses": 1,
-          "kills": 14,
-          "deaths": 18
+          "kills": 19,
+          "deaths": 26
         },
         "dmr_atl": {
           "games": 2,
@@ -10072,8 +10072,8 @@
       },
       "wins": 6,
       "losses": 32,
-      "kills": 120,
-      "deaths": 376,
+      "kills": 122,
+      "deaths": 386,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -10087,8 +10087,8 @@
           "games": 5,
           "wins": 2,
           "losses": 2,
-          "kills": 26,
-          "deaths": 54
+          "kills": 28,
+          "deaths": 64
         },
         "dmr_atl": {
           "games": 2,
@@ -10225,8 +10225,8 @@
       },
       "wins": 52,
       "losses": 26,
-      "kills": 1009,
-      "deaths": 414,
+      "kills": 1027,
+      "deaths": 416,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10240,8 +10240,8 @@
           "games": 9,
           "wins": 8,
           "losses": 1,
-          "kills": 119,
-          "deaths": 57
+          "kills": 137,
+          "deaths": 59
         },
         "dmr_atl": {
           "games": 4,
@@ -24600,8 +24600,8 @@
       },
       "wins": 0,
       "losses": 3,
-      "kills": 28,
-      "deaths": 30,
+      "kills": 33,
+      "deaths": 40,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -24615,8 +24615,8 @@
           "games": 0,
           "wins": 0,
           "losses": 0,
-          "kills": 1,
-          "deaths": 2
+          "kills": 6,
+          "deaths": 12
         },
         "p90_atl": {
           "games": 1,
