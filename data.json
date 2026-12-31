@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2026-12-31T18:49:17.859980110Z",
+  "generated": "2026-12-31T18:54:17.860042102Z",
   "tiers": [
     {
       "key": "HT1",
@@ -9294,7 +9294,7 @@
         "tournament": 1000
       },
       "wins": 0,
-      "losses": 4,
+      "losses": 5,
       "kills": 58,
       "deaths": 67,
       "bestStreak": 0,
@@ -9314,7 +9314,7 @@
           "deaths": 7
         },
         "p90_atl": {
-          "games": 0,
+          "games": 1,
           "wins": 0,
           "losses": 0,
           "kills": 13,
@@ -22887,6 +22887,28 @@
       "licensed": false
     },
     {
+      "uuid": "470ff6cd-7495-358b-bbb6-41fc28dacd61",
+      "name": "perduli",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 1,
+      "deaths": 3,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": false
+    },
+    {
       "uuid": "edc40bba-8a86-3a68-b2de-300966eb5582",
       "name": "qzo32",
       "points": 0,
@@ -23187,6 +23209,36 @@
           "losses": 2,
           "kills": 1,
           "deaths": 4
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "bf87f602-9a0a-30cd-b1a3-eb9122f2fcc6",
+      "name": "BenitoOblisini",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 10,
+      "deaths": 14,
+      "bestStreak": 0,
+      "kits": {
+        "akm_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 0,
+          "deaths": 2
         }
       },
       "licensed": false
