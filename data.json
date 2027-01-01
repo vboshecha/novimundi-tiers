@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2027-01-01T00:04:17.857350657Z",
+  "generated": "2027-01-01T10:09:17.858761419Z",
   "tiers": [
     {
       "key": "HT1",
@@ -9293,10 +9293,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 0,
+      "wins": 1,
       "losses": 5,
-      "kills": 58,
-      "deaths": 67,
+      "kills": 72,
+      "deaths": 75,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -12155,6 +12155,43 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "cb592134-79a3-38b9-aa8b-6f0bb91d1c61",
+      "name": "noijhbnilll",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 9,
+      "deaths": 11,
+      "bestStreak": 0,
+      "kits": {
+        "aug_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 0,
+          "kills": 7,
+          "deaths": 9
+        },
+        "dmr_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 1
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "c859642b-65b6-38c1-8203-58553a2382ff",
@@ -19954,6 +19991,36 @@
         }
       },
       "licensed": false
+    },
+    {
+      "uuid": "e4250ddf-6b87-310c-8d5d-6d60def94ba6",
+      "name": "Miv",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 2,
+      "deaths": 6,
+      "bestStreak": 0,
+      "kits": {
+        "aug_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 0,
+          "kills": 0,
+          "deaths": 1
+        }
+      },
+      "licensed": true
     },
     {
       "uuid": "8184ec86-7f76-38d6-8fc0-27da7cb1902b",
