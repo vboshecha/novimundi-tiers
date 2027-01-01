@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2027-01-01T18:24:17.861744165Z",
+  "generated": "2027-01-01T19:04:17.861715513Z",
   "tiers": [
     {
       "key": "HT1",
@@ -12546,6 +12546,36 @@
       "licensed": false
     },
     {
+      "uuid": "988bd8a1-a8a9-3cfc-a822-7fa36aa0d2f8",
+      "name": "SERTRTE",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 2,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {
+        "tournament": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 2,
+          "deaths": 2
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "4e76ad62-06a8-3884-adf8-a26c3b57aa57",
       "name": "00puubvfz",
       "points": 0,
@@ -14132,6 +14162,36 @@
         }
       },
       "licensed": true
+    },
+    {
+      "uuid": "da120dce-a6ea-3ba7-af05-d9f3a5d81d99",
+      "name": "MGE_Ashot",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 0,
+      "kills": 2,
+      "deaths": 2,
+      "bestStreak": 0,
+      "kits": {
+        "tournament": {
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "kills": 2,
+          "deaths": 2
+        }
+      },
+      "licensed": false
     },
     {
       "uuid": "c1674712-8767-3cdc-a481-960cb19c1af5",
