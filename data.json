@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2027-01-01T19:24:17.869568475Z",
+  "generated": "2027-01-01T19:29:17.866847557Z",
   "tiers": [
     {
       "key": "HT1",
@@ -10115,9 +10115,9 @@
         "tournament": 1000
       },
       "wins": 6,
-      "losses": 35,
-      "kills": 137,
-      "deaths": 429,
+      "losses": 36,
+      "kills": 138,
+      "deaths": 439,
       "bestStreak": 1,
       "kits": {
         "akm_atl": {
@@ -10142,11 +10142,11 @@
           "deaths": 27
         },
         "p90_atl": {
-          "games": 16,
+          "games": 17,
           "wins": 2,
-          "losses": 12,
-          "kills": 66,
-          "deaths": 222
+          "losses": 13,
+          "kills": 67,
+          "deaths": 232
         }
       },
       "licensed": false
@@ -10267,10 +10267,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 56,
+      "wins": 57,
       "losses": 28,
-      "kills": 1094,
-      "deaths": 445,
+      "kills": 1109,
+      "deaths": 446,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10295,11 +10295,11 @@
           "deaths": 25
         },
         "p90_atl": {
-          "games": 31,
-          "wins": 25,
+          "games": 32,
+          "wins": 26,
           "losses": 6,
-          "kills": 507,
-          "deaths": 180
+          "kills": 522,
+          "deaths": 181
         },
         "vintovka": {
           "games": 1,
@@ -13883,6 +13883,36 @@
           "losses": 1,
           "kills": 0,
           "deaths": 1
+        }
+      },
+      "licensed": false
+    },
+    {
+      "uuid": "624f6e5f-528d-3343-a086-f9c6ae29e6ae",
+      "name": "AntoH2016",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 17,
+      "deaths": 23,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 17,
+          "deaths": 23
         }
       },
       "licensed": false
