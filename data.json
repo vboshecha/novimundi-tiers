@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2027-01-01T10:39:17.857274946Z",
+  "generated": "2027-01-01T13:19:17.858799422Z",
   "tiers": [
     {
       "key": "HT1",
@@ -746,7 +746,7 @@
         "m1novi": 1058,
         "tournament": 1016
       },
-      "wins": 113,
+      "wins": 114,
       "losses": 302,
       "kills": 748,
       "deaths": 777,
@@ -4755,7 +4755,7 @@
         "tournament": 1000
       },
       "wins": 6,
-      "losses": 3,
+      "losses": 4,
       "kills": 107,
       "deaths": 60,
       "bestStreak": 0,
