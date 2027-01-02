@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2027-01-02T08:19:17.857334797Z",
+  "generated": "2027-01-02T10:29:17.874692013Z",
   "tiers": [
     {
       "key": "HT1",
@@ -142,10 +142,10 @@
         "m1novi": 984,
         "tournament": 984
       },
-      "wins": 142,
+      "wins": 143,
       "losses": 260,
-      "kills": 1606,
-      "deaths": 993,
+      "kills": 1608,
+      "deaths": 995,
       "bestStreak": 23,
       "kits": {
         "akm_atl": {
@@ -170,11 +170,11 @@
           "deaths": 41
         },
         "p90_atl": {
-          "games": 13,
-          "wins": 10,
+          "games": 14,
+          "wins": 11,
           "losses": 2,
-          "kills": 76,
-          "deaths": 45
+          "kills": 78,
+          "deaths": 46
         },
         "vintovka": {
           "games": 20,
@@ -188,7 +188,7 @@
           "wins": 35,
           "losses": 7,
           "kills": 459,
-          "deaths": 217
+          "deaths": 218
         },
         "tournament": {
           "games": 19,
@@ -9215,6 +9215,43 @@
       "licensed": false
     },
     {
+      "uuid": "7501d176-10f3-3bba-becd-d3b98e8f5663",
+      "name": "grishanattp",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 1,
+      "losses": 1,
+      "kills": 2,
+      "deaths": 3,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 0,
+          "deaths": 3
+        },
+        "m1novi": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 0
+        }
+      },
+      "licensed": false
+    },
+    {
       "uuid": "15520b46-482b-39ad-bbdf-fa96c3b087cc",
       "name": "Amerouse",
       "points": 0,
@@ -16020,6 +16057,43 @@
       "licensed": true
     },
     {
+      "uuid": "21ab4c37-7ab9-39d9-a9ff-8121e17bd3e3",
+      "name": "Sakyra",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 2,
+      "kills": 1,
+      "deaths": 5,
+      "bestStreak": 0,
+      "kits": {
+        "p90_atl": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1,
+          "kills": 1,
+          "deaths": 3
+        },
+        "m1novi": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 0,
+          "deaths": 1
+        }
+      },
+      "licensed": true
+    },
+    {
       "uuid": "ac72ecde-82b4-3a52-8ffa-9258e67d8f56",
       "name": "FedZed654",
       "points": 0,
@@ -16336,9 +16410,9 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 0,
+      "wins": 1,
       "losses": 7,
-      "kills": 14,
+      "kills": 19,
       "deaths": 31,
       "bestStreak": 0,
       "kits": {
@@ -16357,11 +16431,18 @@
           "deaths": 11
         },
         "p90_atl": {
-          "games": 1,
-          "wins": 0,
+          "games": 2,
+          "wins": 1,
           "losses": 1,
-          "kills": 0,
+          "kills": 4,
           "deaths": 3
+        },
+        "m1novi": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 1,
+          "deaths": 0
         }
       },
       "licensed": true
