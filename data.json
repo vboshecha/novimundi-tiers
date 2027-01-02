@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2027-01-02T11:54:17.866483131Z",
+  "generated": "2027-01-02T11:59:17.867313Z",
   "tiers": [
     {
       "key": "HT1",
@@ -3396,9 +3396,9 @@
         "tournament": 1000
       },
       "wins": 33,
-      "losses": 74,
-      "kills": 247,
-      "deaths": 340,
+      "losses": 75,
+      "kills": 251,
+      "deaths": 346,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -3409,11 +3409,11 @@
           "deaths": 39
         },
         "aug_atl": {
-          "games": 15,
+          "games": 16,
           "wins": 5,
-          "losses": 10,
-          "kills": 64,
-          "deaths": 92
+          "losses": 11,
+          "kills": 68,
+          "deaths": 98
         },
         "dmr_atl": {
           "games": 3,
@@ -6262,10 +6262,10 @@
         "m1novi": 1000,
         "tournament": 1000
       },
-      "wins": 25,
+      "wins": 26,
       "losses": 84,
-      "kills": 205,
-      "deaths": 223,
+      "kills": 217,
+      "deaths": 227,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -6276,11 +6276,11 @@
           "deaths": 55
         },
         "aug_atl": {
-          "games": 12,
-          "wins": 2,
+          "games": 13,
+          "wins": 3,
           "losses": 10,
-          "kills": 46,
-          "deaths": 58
+          "kills": 58,
+          "deaths": 62
         },
         "dmr_atl": {
           "games": 4,
@@ -10919,9 +10919,9 @@
         "tournament": 1000
       },
       "wins": 1,
-      "losses": 36,
-      "kills": 8,
-      "deaths": 50,
+      "losses": 37,
+      "kills": 9,
+      "deaths": 57,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
@@ -10932,11 +10932,11 @@
           "deaths": 6
         },
         "aug_atl": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
-          "losses": 1,
-          "kills": 1,
-          "deaths": 5
+          "losses": 2,
+          "kills": 2,
+          "deaths": 12
         },
         "dmr_atl": {
           "games": 1,
