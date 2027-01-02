@@ -1,6 +1,6 @@
 {
   "server": "NoviMundi",
-  "generated": "2027-01-02T10:44:17.860163530Z",
+  "generated": "2027-01-02T10:49:17.860395574Z",
   "tiers": [
     {
       "key": "HT1",
@@ -142,10 +142,10 @@
         "m1novi": 984,
         "tournament": 984
       },
-      "wins": 144,
+      "wins": 145,
       "losses": 261,
-      "kills": 1618,
-      "deaths": 998,
+      "kills": 1649,
+      "deaths": 1012,
       "bestStreak": 23,
       "kits": {
         "akm_atl": {
@@ -13692,6 +13692,28 @@
       "licensed": false
     },
     {
+      "uuid": "f2bec965-37be-356d-97ea-3a110c8c5385",
+      "name": "snexxx",
+      "points": 0,
+      "tiers": {},
+      "elo": {
+        "akm_atl": 1000,
+        "aug_atl": 1000,
+        "dmr_atl": 1000,
+        "p90_atl": 1000,
+        "vintovka": 1000,
+        "m1novi": 1000,
+        "tournament": 1000
+      },
+      "wins": 0,
+      "losses": 1,
+      "kills": 1,
+      "deaths": 4,
+      "bestStreak": 0,
+      "kits": {},
+      "licensed": true
+    },
+    {
       "uuid": "1a9132b0-326a-37ee-a5ef-1acc89a680dd",
       "name": "RegaksS",
       "points": 0,
@@ -16071,11 +16093,18 @@
         "tournament": 1000
       },
       "wins": 1,
-      "losses": 3,
-      "kills": 9,
-      "deaths": 23,
+      "losses": 4,
+      "kills": 15,
+      "deaths": 38,
       "bestStreak": 0,
       "kits": {
+        "aug_atl": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0,
+          "kills": 0,
+          "deaths": 2
+        },
         "p90_atl": {
           "games": 1,
           "wins": 0,
@@ -16411,9 +16440,9 @@
         "tournament": 1000
       },
       "wins": 2,
-      "losses": 8,
-      "kills": 33,
-      "deaths": 46,
+      "losses": 9,
+      "kills": 42,
+      "deaths": 54,
       "bestStreak": 0,
       "kits": {
         "akm_atl": {
